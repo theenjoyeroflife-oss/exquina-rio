@@ -343,7 +343,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 30/11/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
+    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 01/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
     <p>Data, horário e preço mudam. <b>a def.</b> quer dizer horário a confirmar no ingresso, e <b>necessário confirmar</b> pede checagem antes de sair.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -533,7 +533,10 @@ const SRC = {
   tsDedge1204: "https://tasendo.com.br/rio-de-janeiro/festas/d-edge-rio-apresenta-cat-dealers",
   tsDedge1205: "https://tasendo.com.br/rio-de-janeiro/festas/d-edge-rio-apresenta-dogma",
   tsJovelina1209: "https://tasendo.com.br/rio-de-janeiro/festas/baile-charme-de-natal",
-  tsCasacarnaval1211: "https://tasendo.com.br/rio-de-janeiro/festas/baile-charme-essencia-black-11-12"
+  tsCasacarnaval1211: "https://tasendo.com.br/rio-de-janeiro/festas/baile-charme-essencia-black-11-12",
+  tsCirco1218: "https://tasendo.com.br/rio-de-janeiro/festas/matanza-ritual-fest-no-circo-voador",
+  tsJockey1218: "https://tasendo.com.br/rio-de-janeiro/festas/lenine-rio-de-janeiro",
+  tsDedge1218: "https://tasendo.com.br/rio-de-janeiro/festas/d-edge-rio-apresenta-in-da-club-w-victor-ruiz"
 };
 
 const CATS = {
@@ -621,7 +624,7 @@ const E = [
  {id:"amazonicas", v:"ccbb", t:"Exposição Amazônicas: poéticas femininas", c:["cultura"], d:[6,0], h:"09:00", p:"Consulte", ck:1, dur:11, de:"2026-09-02", ate:"2026-11-16", s:"ccbb", x:"Últimos dias: a mostra fica no CCBB até 16/11."}
 ];
 
-// Datas únicas conferidas entre 04 e 30/11/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
+// Datas únicas conferidas entre 04/11 e 01/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
 const D = [
  {id:"d-ginastico-1201", dt:"2026-12-01", v:"ginastico", t:"Jota.pê", c:["show"], h:"19:00", p:"A partir de R$ 11", dur:2, s:"tsGinastico1201", x:"O cantor paulista, de influências que vão de Jorge Ben a Chico Science, no Teatro Sesc Ginástico."},
  {id:"d-sesccopa-1201", dt:"2026-12-01", v:"sesccopa", t:"Danilo Caymmi: Viva Caymmi", c:["show"], h:"19:00", p:"A partir de R$ 7,50", dur:2, s:"tsSesccopa1201", x:"Show intimista só com o violão do maestro Flávio Mendes, passeando por canções da família Caymmi."},
@@ -663,7 +666,10 @@ const D = [
  {id:"d-arenabangu-1213", dt:"2026-12-13", v:"arenabangu", t:"Alexandre Pires", c:["show"], h:"17:00", p:"A partir de R$ 52,25", dur:5, s:"tsArenabangu1213", x:"Show completo e DJs nos 4 anos da Arena Bangu. 17h é a abertura dos portões."},
  {id:"d-sacadura-1213", dt:"2026-12-13", v:"sacadura", t:"Testament, Municipal Waste e Immolation", c:["show"], h:"18:00", p:"A partir de R$ 300", dur:5, s:"tsSacadura1213", x:"Turnê conjunta das três bandas de metal."},
  {id:"d-planet-1213", dt:"2026-12-13", v:"planet", t:"Black Soul Power", c:["charme", "festa"], h:"18:00", p:"Grátis", f:1, ck:1, dur:6, s:"tsPlanet1213", x:"Clássicos da black music em três andares, com pista e karaokê."},
- {id:"d-experience-1214", dt:"2026-12-14", v:"experience", t:"Medulla", c:["show"], h:"19:00", p:"A partir de R$ 35", dur:3, s:"tsExperience1214", x:"Show da banda na série Tranquilo Apresenta."}
+ {id:"d-experience-1214", dt:"2026-12-14", v:"experience", t:"Medulla", c:["show"], h:"19:00", p:"A partir de R$ 35", dur:3, s:"tsExperience1214", x:"Show da banda na série Tranquilo Apresenta."},
+ {id:"d-circo-1218", dt:"2026-12-18", v:"circo", t:"Matanza Ritual Fest", c:["show"], h:"20:00", p:"A partir de R$ 80", dur:5, s:"tsCirco1218", x:"Noite de rock pesado na lona do Circo Voador."},
+ {id:"d-jockey-1218", dt:"2026-12-18", v:"jockey", t:"Lenine", c:["show"], h:"20:00", p:"A partir de R$ 70", dur:3, s:"tsJockey1218", x:"Show do cantor na Brava Arena Jockey."},
+ {id:"d-dedge-1218", dt:"2026-12-18", v:"dedge", t:"In da Club com Victor Ruiz", c:["eletronica"], h:"23:00", p:"Consulte", dur:6, s:"tsDedge1218", x:"O DJ de techno no clube da Zona Portuária."}
 ];
 
 const ALL = E.concat(D);
@@ -1023,7 +1029,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Datas conferidas em 30/11.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
+  const note = `<p class="note"><b>Datas conferidas em 01/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
   const msg = ST.when==="agora" ? "Nada rolando agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");
