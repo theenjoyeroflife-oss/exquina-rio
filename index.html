@@ -345,7 +345,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta duas coisas: a programação fixa de cada lugar (toda segunda, 1º sábado do mês etc.), recalculada todo dia, e as datas avulsas lidas nos perfis de Instagram e nas agendas das casas (Tá Sendo) em 01/12/2026. Quando um post anuncia a atração de uma noite, ele substitui a linha genérica daquele dia. ≈ marca horário aproximado; "a def." é horário ainda não divulgado; "necessário confirmar" marca programação de fontes mais antigas ou que varia muito.</p>
+    <p><b>Como funciona.</b> A agenda junta duas coisas: a programação fixa de cada lugar (toda segunda, 1º sábado do mês etc.), recalculada todo dia, e as datas avulsas lidas nos perfis de Instagram e nas agendas das casas (Tá Sendo) em 02/12/2026. Quando um post anuncia a atração de uma noite, ele substitui a linha genérica daquele dia. ≈ marca horário aproximado; "a def." é horário ainda não divulgado; "necessário confirmar" marca programação de fontes mais antigas ou que varia muito.</p>
     <p>Rodas de rua cancelam com chuva, mudam de dia e às vezes acabam. Antes de sair, veja o perfil da roda ou da casa. Fontes: Mapa das Rodas de Samba 2025 (Prefeitura do Rio), Riotur, Time Out Rio, Catraca Livre, Diário do Rio, Sopa Cultural, O Globo e outras, linkadas em cada evento.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -615,7 +615,11 @@ const SRC = {
   tsBeco1208: "https://tasendo.com.br/rio-de-janeiro/festas/resenha-delcio-luiz-no-beco-do-rato-08-12-2026",
   tsTerraco1213: "https://tasendo.com.br/rio-de-janeiro/festas/nosso-pagode-no-terraco-da-vila-2026-12-13",
   tsArcos1218: "https://tasendo.com.br/rio-de-janeiro/festas/lapa-do-meu-samba-18-12-26",
-  tsScenarium1218: "https://tasendo.com.br/rio-de-janeiro/festas/baile-da-didi-no-rio-scenarium-18-12"
+  tsScenarium1218: "https://tasendo.com.br/rio-de-janeiro/festas/baile-da-didi-no-rio-scenarium-18-12",
+  tsScenarium1219: "https://tasendo.com.br/rio-de-janeiro/festas/samba-feijoada-com-familia-moadir-no-rio-scenarium-19-12",
+  tsPulgas1219: "https://tasendo.com.br/rio-de-janeiro/festas/samba-dos-guimaraes-com-resenha-como-antigamente-2026-12-19",
+  tsGema1219: "https://tasendo.com.br/rio-de-janeiro/festas/andrezao-do-cacique-19-12",
+  tsScenarium1219b: "https://tasendo.com.br/rio-de-janeiro/festas/dandara-alves-no-rio-scenarium-19-12"
 };
 
 const CATS = {
@@ -895,7 +899,7 @@ const E = [
  {id:"nevadakara", v:"nevada", t:"Karaokê do Nevada", c:["karaoke"], d:[3,4,5,6,0], h:"19:00", p:"Consulte", ck:1, dur:7, s:"nevada", x:"Conhecido como o maior karaokê da Tijuca, com sinuca e cerveja gelada, de quarta a domingo até as 2h."}
 ];
 
-// Datas avulsas conferidas no Tá Sendo em 01/12/2026 (o navegador com o Instagram não estava disponível). rep = eventos fixos que essa data substitui; tbd = horário não divulgado.
+// Datas avulsas conferidas no Tá Sendo em 02/12/2026 (o navegador com o Instagram não estava disponível). rep = eventos fixos que essa data substitui; tbd = horário não divulgado.
 const D = [
  {id:"d-batuq-1202", dt:"2026-12-02", v:"batuq", t:"Dia do Samba: Breno Bené entre Bambas", c:["samba", "pagode"], h:"17:00", p:"R$ 27,50", dur:6, s:"tsBatuq1202", x:"Lançamento do audiovisual de Breno Bené no Dia do Samba, com Mauro Diniz, PH Mocidade, Leandro Fab e Tendinha da Sorte."},
  {id:"d-scenarium-1202", dt:"2026-12-02", v:"scenarium", t:"Grupo Arruda", c:["samba"], h:"19:00", p:"R$ 20", dur:4, s:"tsScenarium1202", x:"Noite de samba no casarão da Lavradio."},
@@ -935,7 +939,11 @@ const D = [
  {id:"d-gema-1216", dt:"2026-12-16", v:"gema", t:"Samba de Jorge", c:["samba"], h:"20:30", p:"Ingresso", rep:["gema"], dur:3, s:"tsGema1216", x:"Casa abre às 19h30; show às 20h30."},
  {id:"d-scenarium-1217", dt:"2026-12-17", v:"scenarium", t:"Quinteto Dolente", c:["samba", "choro"], h:"19:00", p:"R$ 20", dur:4, s:"tsScenarium1217", x:"Noite de música no casarão da Lavradio."},
  {id:"d-arcos-1218", dt:"2026-12-18", v:"arcos", t:"Lapa do Meu Samba", c:["samba", "pagode"], h:"19:00", p:"Grátis", f:1, dur:4, s:"tsArcos1218", x:"Roda semanal e gratuita embaixo dos Arcos."},
- {id:"d-scenarium-1218", dt:"2026-12-18", v:"scenarium", t:"Baile da Didi", c:["samba"], h:"19:00", p:"R$ 25", dur:4, s:"tsScenarium1218", x:"Noite de música no casarão da Lavradio."}
+ {id:"d-scenarium-1218", dt:"2026-12-18", v:"scenarium", t:"Baile da Didi", c:["samba"], h:"19:00", p:"R$ 25", dur:4, s:"tsScenarium1218", x:"Noite de música no casarão da Lavradio."},
+ {id:"d-scenarium-1219", dt:"2026-12-19", v:"scenarium", t:"Samba & Feijoada com Família Moadir", c:["samba", "feijoada"], h:"12:00", p:"R$ 75", rep:["scenfeij"], dur:5, s:"tsScenarium1219", x:"Casa abre às 12h, com feijoada e samba ao vivo."},
+ {id:"d-pulgas-1219", dt:"2026-12-19", v:"pulgas", t:"Samba dos Guimarães com Resenha Como Antigamente", c:["samba"], h:"19:30", p:"R$ 17,99", dur:4, s:"tsPulgas1219", x:"Roda de sábado no Largo dos Guimarães."},
+ {id:"d-scenarium-1219b", dt:"2026-12-19", v:"scenarium", t:"Dandara Alves", c:["samba"], h:"20:00", p:"R$ 30", dur:4, s:"tsScenarium1219b", x:"Noite de samba no casarão da Lavradio."},
+ {id:"d-gema-1219", dt:"2026-12-19", v:"gema", t:"Andrezão do Cacique", c:["samba", "pagode"], h:"22:00", p:"Ingresso", rep:["gema"], dur:3, s:"tsGema1219", x:"Casa abre às 20h30; show às 22h."}
 ];
 const ALL = E.concat(D);
 const VBY = Object.fromEntries(V.concat(SEG).map(v=>[v.id,v]));
@@ -1292,7 +1300,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Atualizado com o Instagram e a agenda das casas em 01/12.</b> Linhas com o selo <b>anunciado no Instagram</b> vieram de posts com data; as demais seguem a programação fixa da roda ou do bar. ≈ é horário aproximado; <b>necessário confirmar</b> pede checagem no perfil antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : " Em cada dia, os eventos seguem a popularidade do gênero no Rio (samba, pagode, bossa nova, rock…), com os <b>botequins</b> na frente."}</p>`;
+  const note = `<p class="note"><b>Atualizado com o Instagram e a agenda das casas em 02/12.</b> Linhas com o selo <b>anunciado no Instagram</b> vieram de posts com data; as demais seguem a programação fixa da roda ou do bar. ≈ é horário aproximado; <b>necessário confirmar</b> pede checagem no perfil antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : " Em cada dia, os eventos seguem a popularidade do gênero no Rio (samba, pagode, bossa nova, rock…), com os <b>botequins</b> na frente."}</p>`;
   const msg = ST.when==="agora" ? "Nenhuma roda no ar agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");
