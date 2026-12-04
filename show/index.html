@@ -343,7 +343,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 03/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
+    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 04/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
     <p>Data, horário e preço mudam. <b>a def.</b> quer dizer horário a confirmar no ingresso, e <b>necessário confirmar</b> pede checagem antes de sair.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -636,10 +636,8 @@ const E = [
  {id:"amazonicas", v:"ccbb", t:"Exposição Amazônicas: poéticas femininas", c:["cultura"], d:[6,0], h:"09:00", p:"Consulte", ck:1, dur:11, de:"2026-09-02", ate:"2026-11-16", s:"ccbb", x:"Últimos dias: a mostra fica no CCBB até 16/11."}
 ];
 
-// Datas únicas conferidas entre 04/11 e 03/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
+// Datas únicas conferidas entre 04/11 e 04/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
 const D = [
- {id:"d-experience-1203", dt:"2026-12-03", v:"experience", t:"YOÙN", c:["show"], h:"20:00", p:"A partir de R$ 45", dur:3, s:"tsExperience1203", x:"O duo da Baixada mistura R&B, rap, jazz, soul e hip hop. Portas às 19h."},
- {id:"d-aldeia-1203", dt:"2026-12-03", v:"aldeia", t:"Green Club na Aldeia Lagoa", c:["festa"], h:"21:00", p:"A partir de R$ 55", dur:5, s:"tsAldeia1203", x:"Noite de festa na Aldeia Lagoa, no Parque dos Patins."},
  {id:"d-circo-1204", dt:"2026-12-04", v:"circo", t:"Zé Ibarra: turnê Afim", c:["show"], h:"20:00", p:"A partir de R$ 80", dur:4, s:"tsCirco1204", x:"O cantor apresenta o segundo disco solo, Afim, na lona do Circo Voador."},
  {id:"d-jockey-1204", dt:"2026-12-04", v:"jockey", t:"Guilherme Arantes", c:["show"], h:"20:00", p:"A partir de R$ 165", dur:3, s:"tsJockey1204", x:"Show na Brava Arena Jockey; portões às 18h."},
  {id:"d-caza-1204", dt:"2026-12-04", v:"caza", t:"Sintonia com Rogê", c:["show"], h:"21:00", p:"A partir de R$ 40", dur:5, s:"tsCaza1204", x:"O cantor e compositor comanda uma noite de samba e balanço na Lagoa."},
@@ -1047,7 +1045,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Datas conferidas em 03/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
+  const note = `<p class="note"><b>Datas conferidas em 04/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
   const msg = ST.when==="agora" ? "Nada rolando agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");
