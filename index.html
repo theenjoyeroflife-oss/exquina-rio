@@ -345,7 +345,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta duas coisas: a programação fixa de cada lugar (toda segunda, 1º sábado do mês etc.), recalculada todo dia, e as datas avulsas lidas nos perfis de Instagram e nas agendas das casas (Tá Sendo) em 10/12/2026. Quando um post anuncia a atração de uma noite, ele substitui a linha genérica daquele dia. ≈ marca horário aproximado; "a def." é horário ainda não divulgado; "necessário confirmar" marca programação de fontes mais antigas ou que varia muito.</p>
+    <p><b>Como funciona.</b> A agenda junta duas coisas: a programação fixa de cada lugar (toda segunda, 1º sábado do mês etc.), recalculada todo dia, e as datas avulsas lidas nos perfis de Instagram e nas agendas das casas (Tá Sendo) em 11/12/2026. Quando um post anuncia a atração de uma noite, ele substitui a linha genérica daquele dia. ≈ marca horário aproximado; "a def." é horário ainda não divulgado; "necessário confirmar" marca programação de fontes mais antigas ou que varia muito.</p>
     <p>Rodas de rua cancelam com chuva, mudam de dia e às vezes acabam. Antes de sair, veja o perfil da roda ou da casa. Fontes: Mapa das Rodas de Samba 2025 (Prefeitura do Rio), Riotur, Time Out Rio, Catraca Livre, Diário do Rio, Sopa Cultural, O Globo e outras, linkadas em cada evento.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -668,7 +668,21 @@ const SRC = {
   tsOmar1210: "https://tasendo.com.br/rio-de-janeiro/festas/pagode-do-feijao-no-bar-do-omar-10-12-26",
   tsBeco1211: "https://tasendo.com.br/rio-de-janeiro/festas/toninho-geraes-no-beco-do-rato-2026-12-11",
   tsTerraco1227: "https://tasendo.com.br/rio-de-janeiro/festas/arruda-no-terraco-da-vila-2026-12-27",
-  tsAlfa1227: "https://tasendo.com.br/rio-de-janeiro/festas/orquestra-republicana-no-alfa-bar"
+  tsAlfa1227: "https://tasendo.com.br/rio-de-janeiro/festas/orquestra-republicana-no-alfa-bar",
+  tsPortela1211: "https://tasendo.com.br/rio-de-janeiro/festas/11-12-portela-convida-mocidade",
+  tsAlfa1212: "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-peixe-12-12-26",
+  tsBatuq1213: "https://tasendo.com.br/rio-de-janeiro/festas/sandra-de-sa-jet-samba-black-na-batuq",
+  tsBarlapa1216: "https://tasendo.com.br/rio-de-janeiro/festas/revelacao-no-bar-da-lapa-2026-12-16",
+  tsBarlapa1217: "https://tasendo.com.br/rio-de-janeiro/festas/fundo-de-quintal-no-bar-da-lapa-2026-12-17",
+  tsAlfa1219: "https://tasendo.com.br/rio-de-janeiro/festas/encontro-das-maes-boemias-19-12-26",
+  tsBatuq1220: "https://tasendo.com.br/rio-de-janeiro/festas/fabinho-santo-de-casa-na-batuq",
+  tsBatuq1226: "https://tasendo.com.br/rio-de-janeiro/festas/suel-dinho-luz-na-batuq",
+  tsCac1226: "https://tasendo.com.br/rio-de-janeiro/festas/samba-do-nobre-com-dudu-nobre-e-convidados-26-12-26",
+  tsClementina1226: "https://tasendo.com.br/rio-de-janeiro/festas/roda-de-samba-do-bom-gosto-quintal-da-clementina-2026-12-26",
+  tsBeco1226: "https://tasendo.com.br/rio-de-janeiro/festas/casuarina-26-de-dezembro-sabado-no-beco-do-rato",
+  tsBeco1227: "https://tasendo.com.br/rio-de-janeiro/festas/sede-de-samba-2026-12-27",
+  tsBatuq1227: "https://tasendo.com.br/rio-de-janeiro/festas/quintal-da-magia-na-batuq-2026-12-27",
+  tsRenas1228: "https://tasendo.com.br/rio-de-janeiro/festas/moacyr-luz-e-samba-do-trabalhador-28-de-dezembro-ultimo-samba-do-ano"
 };
 
 const CATS = {
@@ -948,21 +962,19 @@ const E = [
  {id:"nevadakara", v:"nevada", t:"Karaokê do Nevada", c:["karaoke"], d:[3,4,5,6,0], h:"19:00", p:"Consulte", ck:1, dur:7, s:"nevada", x:"Conhecido como o maior karaokê da Tijuca, com sinuca e cerveja gelada, de quarta a domingo até as 2h."}
 ];
 
-// Datas avulsas conferidas no Tá Sendo em 10/12/2026 (o navegador com o Instagram não estava disponível). rep = eventos fixos que essa data substitui; tbd = horário não divulgado.
+// Datas avulsas conferidas no Tá Sendo em 11/12/2026 (o navegador com o Instagram não estava disponível). rep = eventos fixos que essa data substitui; tbd = horário não divulgado.
 const D = [
- {id:"d-scenarium-1210", dt:"2026-12-10", v:"scenarium", t:"Grupo São Sebastião e Flávia Enne", c:["samba"], h:"19:00", p:"R$ 20", dur:4, s:"tsScenarium1210", x:"Noite de samba no casarão da Lavradio."},
- {id:"d-omar-1210", dt:"2026-12-10", v:"omar", t:"Pagode do Feijão", c:["pagode", "samba"], h:"19:00", p:"Grátis", f:1, rep:["omarsem"], dur:5, s:"tsOmar1210", x:"Toda quinta, pagode na birosca do Morro do Pinto."},
- {id:"d-gema-1210", dt:"2026-12-10", v:"gema", t:"Andrezão do Cacique", c:["samba", "pagode"], h:"20:30", p:"Ingresso", rep:["gema"], dur:3, s:"tsGema1210", x:"Casa abre às 19h30; show às 20h30."},
- {id:"d-beco-1210", dt:"2026-12-10", v:"beco", t:"Encontros Casuais com Inácio Rios e Mosquito", c:["samba"], h:"21:00", p:"R$ 33,99", rep:["casuais"], dur:4, s:"tsBeco1210", x:"Casa abre às 18h; roda às 21h."},
  {id:"d-mocamba-1211", dt:"2026-12-11", v:"mocamba", t:"Samba da Constituição canta Djavan", c:["samba"], h:"18:00", p:"Consulte", dur:5, s:"tsMocamba1211", x:"Início às 18h, na Gamboa."},
  {id:"d-beco-1211", dt:"2026-12-11", v:"beco", t:"Toninho Geraes", c:["samba"], h:"18:00", ap:1, p:"R$ 38,99", dur:5, s:"tsBeco1211", x:"Sexta de samba com o compositor no Beco do Rato."},
  {id:"d-arcos-1211", dt:"2026-12-11", v:"arcos", t:"Lapa do Meu Samba", c:["samba", "pagode"], h:"19:00", p:"Grátis", f:1, dur:4, s:"tsArcos1211", x:"Roda semanal e gratuita embaixo dos Arcos."},
  {id:"d-scenarium-1211", dt:"2026-12-11", v:"scenarium", t:"Clara Costa", c:["samba"], h:"19:00", p:"R$ 25", dur:4, s:"tsScenarium1211", x:"Noite de samba no casarão da Lavradio."},
+ {id:"d-portela-1211", dt:"2026-12-11", v:"portela", t:"Portela Convida Mocidade", c:["samba"], h:"19:00", ap:1, p:"R$ 25", dur:6, s:"tsPortela1211", x:"A quadra da Portela recebe a Mocidade Independente de Padre Miguel para uma noite de samba entre as duas escolas."},
  {id:"d-demo-1211", dt:"2026-12-11", v:"demo", t:"Forró do Demo com Denis Ferreira", c:["forro"], h:"20:00", p:"R$ 25", dur:6, s:"tsDemo1211", x:"Toda sexta, agora das 20h à 1h30."},
  {id:"d-scenarium-1212", dt:"2026-12-12", v:"scenarium", t:"Samba & Feijoada com Dandara Alves", c:["samba", "feijoada"], h:"12:00", p:"R$ 75", rep:["scenfeij"], dur:5, s:"tsScenarium1212", x:"Casa abre às 12h, com feijoada e samba ao vivo."},
  {id:"d-renas-1212", dt:"2026-12-12", v:"renas", t:"Os Caras da Rua", c:["samba", "pagode"], h:"15:00", p:"R$ 23,99", dur:6, s:"tsRenas1212", x:"O selo autoral da FM O Dia reúne artistas das rodas de samba e dos bares do Rio."},
  {id:"d-terraco-1212", dt:"2026-12-12", v:"terraco", t:"Kiloucura e Billy SP", c:["pagode"], h:"15:00", p:"Grátis até 18h", f:1, dur:7, s:"tsTerraco1212", x:"Das 15h às 22h. Entrada grátis até 18h com retirada de ingresso; depois, couvert."},
  {id:"d-cac-1212", dt:"2026-12-12", v:"cac", t:"Terreiro de Crioulo no Cacique de Ramos", c:["samba"], h:"15:00", p:"R$ 27,50", dur:6, s:"tsCac1212", x:"A roda de Realengo faz edição na quadra do Cacique, em Olaria."},
+ {id:"d-alfa-1212", dt:"2026-12-12", v:"alfa", t:"Samba do Peixe: última do ano", c:["samba"], h:"15:00", p:"Consulte", rep:["peixe"], dur:5, s:"tsAlfa1212", x:"Última edição de 2026 do Samba do Peixe, com samba de raiz a partir das 15h."},
  {id:"d-clementina-1212", dt:"2026-12-12", v:"clementina", t:"Galocantô", c:["samba"], h:"16:00", p:"Consulte", dur:6, s:"tsClementina1212", x:"Tarde de samba com o Galocantô no Quintal da Clementina."},
  {id:"d-mocamba-1212", dt:"2026-12-12", v:"mocamba", t:"Samba Vicente convida Nego Álvaro", c:["samba"], h:"18:00", p:"Consulte", dur:5, s:"tsMocamba1212", x:"Roda na Gamboa a partir das 18h."},
  {id:"d-beco-1212", dt:"2026-12-12", v:"beco", t:"Leonardo Bessa e Amanda Amado", c:["samba"], h:"19:00", p:"R$ 38,99", rep:["becosabnoite"], dur:6, s:"tsBeco1212", x:"Leonardo Bessa abre às 19h; depois, Amanda Amado."},
@@ -971,6 +983,7 @@ const D = [
  {id:"d-demo-1212", dt:"2026-12-12", v:"demo", t:"Ó do Forró: Baile do Forró no Rio de fim de ano", c:["forro"], h:"21:00", p:"R$ 30", dur:5, s:"tsDemo1212", x:"Edição especial de fim de ano do baile no Democráticos."},
  {id:"d-gema-1212", dt:"2026-12-12", v:"gema", t:"Família Moadir", c:["samba"], h:"22:00", p:"Ingresso", rep:["gema"], dur:3, s:"tsGema1212", x:"Casa abre às 20h30; show às 22h."},
  {id:"d-terraco-1213", dt:"2026-12-13", v:"terraco", t:"Nosso Pagode", c:["pagode"], h:"15:00", p:"Grátis até 18h", f:1, dur:7, s:"tsTerraco1213", x:"Das 15h às 22h. Entrada grátis até 18h com retirada de ingresso; depois, couvert."},
+ {id:"d-batuq-1213", dt:"2026-12-13", v:"batuq", t:"Sandra de Sá e Jet Samba Black", c:["samba"], h:"16:00", p:"A partir de R$ 27,50", dur:6, s:"tsBatuq1213", x:"Sandra de Sá se apresenta pela primeira vez na BatuQ, com o Jet Samba Black misturando samba e soul."},
  {id:"d-essencia-1213", dt:"2026-12-13", v:"essencia", t:"Samba do Xoxó", c:["samba"], h:"17:00", p:"Consulte", dur:5, s:"tsEssencia1213", x:"Domingo de samba no Cachambi."},
  {id:"d-bottle-1213", dt:"2026-12-13", v:"bottle", t:"Dendê Macêdo: Afro Bossa Jazz", c:["bossa", "jazz"], h:"18:00", p:"R$ 60", rep:["bottle"], dur:3, s:"tsBottle1213", x:"O percussionista e compositor baiano se apresenta com participação de Thaís Fraga."},
  {id:"d-clementina-1213", dt:"2026-12-13", v:"clementina", t:"Suprassumo do Amor com Marquinho Sensação", c:["samba", "pagode"], h:"18:30", p:"R$ 38,99", dur:5, s:"tsClementina1213", x:"Domingo de pagode romântico com convidados especiais."},
@@ -978,9 +991,11 @@ const D = [
  {id:"d-beco-1214", dt:"2026-12-14", v:"beco", t:"Arlindinho das Antigas", c:["samba"], h:"18:00", p:"R$ 38,99", rep:["arlindinho"], dur:4, s:"tsBeco1214", x:"A roda das segundas, com a Banda Bom Aprendiz."},
  {id:"d-clementina-1215", dt:"2026-12-15", v:"clementina", t:"Terça Feira Maneira com Vinny Santa Fé", c:["samba"], h:"20:00", p:"R$ 33,99", dur:4, s:"tsClementina1215", x:"Show de Vinny Santa Fé com abertura de Allan Ylê."},
  {id:"d-gema-1215", dt:"2026-12-15", v:"gema", t:"Rennan Ribeiro", c:["samba"], h:"20:30", p:"Ingresso", rep:["gema"], dur:3, s:"tsGema1215", x:"Casa abre às 19h30; show às 20h30."},
+ {id:"d-barlapa-1216", dt:"2026-12-16", v:"barlapa", t:"Revelação no Bar da Lapa", c:["pagode", "samba"], h:"19:00", p:"Lote 1 R$ 60", dur:7, s:"tsBarlapa1216", x:"Portas e roda com Bem D+ às 19h; Revelação sobe ao palco à meia-noite."},
  {id:"d-gema-1216", dt:"2026-12-16", v:"gema", t:"Samba de Jorge", c:["samba"], h:"20:30", p:"Ingresso", rep:["gema"], dur:3, s:"tsGema1216", x:"Casa abre às 19h30; show às 20h30."},
  {id:"d-clementina-1217", dt:"2026-12-17", v:"clementina", t:"Juntos & Misturados", c:["samba"], h:"18:00", p:"R$ 23,99", dur:5, s:"tsClementina1217", x:"Noite de samba e gafieira no Quintal da Clementina."},
  {id:"d-scenarium-1217", dt:"2026-12-17", v:"scenarium", t:"Quinteto Dolente", c:["samba", "choro"], h:"19:00", p:"R$ 20", dur:4, s:"tsScenarium1217", x:"Noite de música no casarão da Lavradio."},
+ {id:"d-barlapa-1217", dt:"2026-12-17", v:"barlapa", t:"Fundo de Quintal no Bar da Lapa", c:["samba", "pagode"], h:"19:00", p:"Lote 1 R$ 30", dur:7, s:"tsBarlapa1217", x:"Portas e roda com Favelou às 19h; Fundo de Quintal sobe ao palco à meia-noite."},
  {id:"d-beco-1217", dt:"2026-12-17", v:"beco", t:"Encontros Casuais com Inácio Rios e Mosquito", c:["samba"], h:"21:00", p:"R$ 33,99", rep:["casuais"], dur:4, s:"tsBeco1217", x:"Casa abre às 18h; roda às 21h."},
  {id:"d-gema-1217", dt:"2026-12-17", v:"gema", t:"Samba de Lei", c:["samba"], h:"22:00", p:"Ingresso", rep:["gema"], dur:3, s:"tsGema1217", x:"Show principal às 22h."},
  {id:"d-arcos-1218", dt:"2026-12-18", v:"arcos", t:"Lapa do Meu Samba", c:["samba", "pagode"], h:"19:00", p:"Grátis", f:1, dur:4, s:"tsArcos1218", x:"Roda semanal e gratuita embaixo dos Arcos."},
@@ -988,6 +1003,7 @@ const D = [
  {id:"d-mocamba-1218", dt:"2026-12-18", v:"mocamba", t:"Samba do Xoxó", c:["samba"], h:"20:00", p:"Consulte", dur:5, s:"tsMocamba1218", x:"Roda na Gamboa a partir das 20h."},
  {id:"d-scenarium-1219", dt:"2026-12-19", v:"scenarium", t:"Samba & Feijoada com Família Moadir", c:["samba", "feijoada"], h:"12:00", p:"R$ 75", rep:["scenfeij"], dur:5, s:"tsScenarium1219", x:"Casa abre às 12h, com feijoada e samba ao vivo."},
  {id:"d-terraco-1219", dt:"2026-12-19", v:"terraco", t:"Samba de Santo Antônio", c:["samba"], h:"15:00", p:"Grátis até 18h", f:1, dur:7, s:"tsTerraco1219", x:"Das 15h às 22h. Entrada grátis até 18h com retirada de ingresso; depois, couvert."},
+ {id:"d-alfa-1219", dt:"2026-12-19", v:"alfa", t:"Encontro das Mães Boêmias com As Saideiras", c:["samba"], h:"15:00", p:"Consulte", dur:5, s:"tsAlfa1219", x:"Roda de samba com As Saideiras pensada para ir com as crianças, que têm oficinas. Última do ano."},
  {id:"d-clementina-1219", dt:"2026-12-19", v:"clementina", t:"Délcio Luiz e Banda Clementina", c:["samba", "pagode"], h:"16:00", p:"Consulte", dur:6, s:"tsClementina1219", x:"Sábado de samba com Délcio Luiz no Quintal da Clementina."},
  {id:"d-pulgas-1219", dt:"2026-12-19", v:"pulgas", t:"Samba dos Guimarães com Resenha Como Antigamente", c:["samba"], h:"19:30", p:"R$ 17,99", dur:4, s:"tsPulgas1219", x:"Roda de sábado no Largo dos Guimarães."},
  {id:"d-scenarium-1219b", dt:"2026-12-19", v:"scenarium", t:"Dandara Alves", c:["samba"], h:"20:00", p:"R$ 30", dur:4, s:"tsScenarium1219b", x:"Noite de samba no casarão da Lavradio."},
@@ -996,6 +1012,7 @@ const D = [
  {id:"d-terraco-1220", dt:"2026-12-20", v:"terraco", t:"Samba do Xoxó", c:["samba"], h:"15:00", p:"Grátis até 18h", f:1, dur:7, s:"tsTerraco1220", x:"Das 15h às 22h. Entrada grátis até 18h com retirada de ingresso; depois, couvert."},
  {id:"d-clementina-1220", dt:"2026-12-20", v:"clementina", t:"Botequim do Maestro", c:["samba"], h:"16:00", p:"Consulte", dur:6, s:"tsClementina1220", x:"Tarde de samba no Quintal da Clementina."},
  {id:"d-beco-1220", dt:"2026-12-20", v:"beco", t:"Banda Beco do Rato com feijoada", c:["samba", "feijoada"], h:"16:00", p:"R$ 23,99", rep:["becodom"], dur:5, s:"tsBeco1220", x:"Domingo com feijoada a partir das 12h e a banda da casa."},
+ {id:"d-batuq-1220", dt:"2026-12-20", v:"batuq", t:"Fabinho e Santo de Casa", c:["pagode"], h:"16:00", p:"A partir de R$ 27,50", dur:6, s:"tsBatuq1220", x:"Domingo de pagode na Casinha Amarela com Fabinho e o Santo de Casa."},
  {id:"d-renas-1221", dt:"2026-12-21", v:"renas", t:"Samba do Trabalhador de Natal com Moacyr Luz", c:["samba"], h:"16:30", p:"R$ 44", rep:["trab"], dur:5, s:"tsRenas1221", x:"Edição de Natal da roda de segunda, em local coberto."},
  {id:"d-beco-1221", dt:"2026-12-21", v:"beco", t:"Arlindinho das Antigas", c:["samba"], h:"18:00", p:"R$ 38,99", rep:["arlindinho"], dur:4, s:"tsBeco1221", x:"A roda das segundas, com a Banda Bom Aprendiz."},
  {id:"d-beco-1222", dt:"2026-12-22", v:"beco", t:"Resenha Délcio Luiz", c:["samba", "pagode"], h:"18:00", ap:1, p:"R$ 33,99", rep:["delcio"], dur:5, s:"tsBeco1222", x:"Délcio Luiz comanda a roda de terça no Beco."},
@@ -1005,11 +1022,18 @@ const D = [
  {id:"d-renas-1225", dt:"2026-12-25", v:"renas", t:"Natal do Rena com Fruta do Pé", c:["samba"], h:"16:00", p:"R$ 23,99", dur:6, s:"tsRenas1225", x:"Samba autoral no dia de Natal com a roda de raiz da Zona Oeste."},
  {id:"d-arcos-1225", dt:"2026-12-25", v:"arcos", t:"Lapa do Meu Samba", c:["samba", "pagode"], h:"19:00", p:"Grátis", f:1, ck:1, dur:4, s:"tsArcos1225", x:"Roda semanal e gratuita embaixo dos Arcos; confira se acontece no Natal."},
  {id:"d-scenarium-1226", dt:"2026-12-26", v:"scenarium", t:"Samba & Feijoada com Adilson da Vila", c:["samba", "feijoada"], h:"12:00", p:"R$ 75", rep:["scenfeij"], dur:5, s:"tsScenarium1226", x:"Casa abre às 12h, com feijoada e samba ao vivo."},
+ {id:"d-cac-1226", dt:"2026-12-26", v:"cac", t:"Samba do Nobre: Dudu Nobre, Xande de Pilares e Andrézinho do Molejo", c:["samba", "pagode"], h:"14:00", p:"Consulte", dur:8, s:"tsCac1226", x:"Pré-réveillon com Dudu Nobre recebendo Andrézinho do Molejo, Xande de Pilares, Família Pagodinho e Ramon Ramos."},
  {id:"d-terraco-1226", dt:"2026-12-26", v:"terraco", t:"Bernini", c:["samba", "pagode"], h:"15:00", p:"Grátis até 18h", f:1, dur:7, s:"tsTerraco1226", x:"Das 15h às 22h. Entrada grátis até 18h com retirada de ingresso; depois, couvert."},
+ {id:"d-batuq-1226", dt:"2026-12-26", v:"batuq", t:"Suel e Dinho Luz", c:["pagode"], h:"16:00", p:"A partir de R$ 27,50", dur:6, s:"tsBatuq1226", x:"Suel e Dinho Luz comandam o pagode de sábado na BatuQ."},
+ {id:"d-clementina-1226", dt:"2026-12-26", v:"clementina", t:"Roda de Samba do Bom Gosto", c:["samba", "pagode"], h:"16:00", p:"A partir de R$ 18,99", dur:6, s:"tsClementina1226", x:"O Grupo Bom Gosto fecha 2026 com edição especial da sua roda no Quintal da Clementina."},
+ {id:"d-beco-1226", dt:"2026-12-26", v:"beco", t:"Casuarina", c:["samba"], h:"18:00", p:"R$ 35", rep:["becosabnoite"], dur:8, s:"tsBeco1226", x:"Abertura da casa às 18h, Favelou às 19h e Casuarina às 22h40. Todo último sábado do mês."},
  {id:"d-pulgas-1226", dt:"2026-12-26", v:"pulgas", t:"Samba dos Guimarães com Samba do Xoxó", c:["samba"], h:"19:30", p:"R$ 20,99", dur:4, s:"tsPulgas1226", x:"Roda de sábado no Largo dos Guimarães."},
  {id:"d-gema-1226", dt:"2026-12-26", v:"gema", t:"Pré-Réveillon do JP Silva", c:["samba"], h:"22:00", p:"Ingresso", rep:["gema"], dur:3, s:"tsGema1226", x:"Casa abre às 20h30; show às 22h."},
+ {id:"d-beco-1227", dt:"2026-12-27", v:"beco", t:"Sede de Samba: último do ano", c:["samba"], h:"14:00", p:"A partir de R$ 28,99", rep:["becodom"], dur:6, s:"tsBeco1227", x:"Tarde de domingo com roda de samba e almoço especial a partir das 12h."},
  {id:"d-terraco-1227", dt:"2026-12-27", v:"terraco", t:"Arruda: último samba do ano", c:["samba"], h:"15:00", p:"Grátis até 18h", f:1, dur:7, s:"tsTerraco1227", x:"Das 15h às 22h, com todos de branco. Entrada grátis até 18h com retirada de ingresso; depois, couvert."},
- {id:"d-alfa-1227", dt:"2026-12-27", v:"alfa", t:"Reencontro da Orquestra Republicana", c:["samba"], h:"16:00", p:"R$ 16,99", dur:5, s:"tsAlfa1227", x:"A orquestra volta a tocar junta no Alfa Bar, no Boulevard Olímpico."}
+ {id:"d-alfa-1227", dt:"2026-12-27", v:"alfa", t:"Reencontro da Orquestra Republicana", c:["samba"], h:"16:00", p:"R$ 16,99", dur:5, s:"tsAlfa1227", x:"A orquestra volta a tocar junta no Alfa Bar, no Boulevard Olímpico."},
+ {id:"d-batuq-1227", dt:"2026-12-27", v:"batuq", t:"Quintal da Magia: último do ano", c:["samba", "pagode"], h:"16:00", p:"A partir de R$ 27,50", dur:6, s:"tsBatuq1227", x:"Última edição do ano do Quintal da Magia na Casinha Amarela."},
+ {id:"d-renas-1228", dt:"2026-12-28", v:"renas", t:"Samba do Trabalhador com Moacyr Luz: último do ano", c:["samba"], h:"16:30", p:"A partir de R$ 44", rep:["trab"], dur:5, s:"tsRenas1228", x:"Último Samba do Trabalhador de 2026. A casa pede para ir de branco; local coberto."}
 ];
 const ALL = E.concat(D);
 const VBY = Object.fromEntries(V.concat(SEG).map(v=>[v.id,v]));
@@ -1366,7 +1390,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Atualizado com o Instagram e a agenda das casas em 10/12.</b> Linhas com o selo <b>anunciado no Instagram</b> vieram de posts com data; as demais seguem a programação fixa da roda ou do bar. ≈ é horário aproximado; <b>necessário confirmar</b> pede checagem no perfil antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : " Em cada dia, os eventos seguem a popularidade do gênero no Rio (samba, pagode, bossa nova, rock…), com os <b>botequins</b> na frente."}</p>`;
+  const note = `<p class="note"><b>Atualizado com o Instagram e a agenda das casas em 11/12.</b> Linhas com o selo <b>anunciado no Instagram</b> vieram de posts com data; as demais seguem a programação fixa da roda ou do bar. ≈ é horário aproximado; <b>necessário confirmar</b> pede checagem no perfil antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : " Em cada dia, os eventos seguem a popularidade do gênero no Rio (samba, pagode, bossa nova, rock…), com os <b>botequins</b> na frente."}</p>`;
   const msg = ST.when==="agora" ? "Nenhuma roda no ar agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");

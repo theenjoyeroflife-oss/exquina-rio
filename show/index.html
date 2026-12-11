@@ -343,7 +343,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 10/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
+    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 11/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
     <p>Data, horário e preço mudam. <b>a def.</b> quer dizer horário a confirmar no ingresso, e <b>necessário confirmar</b> pede checagem antes de sair.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -559,7 +559,22 @@ const SRC = {
   tsArvrao1226: "https://tasendo.com.br/rio-de-janeiro/festas/diproposito-no-mirante-do-arvrao",
   tsLido1226: "https://tasendo.com.br/rio-de-janeiro/festas/rock-80-festival-copacabana-26-e-27-dezembro",
   tsUrca1227: "https://tasendo.com.br/rio-de-janeiro/festas/rara-alto-verao-rio-de-janeiro-27-12-2026",
-  tsBoho1227: "https://tasendo.com.br/rio-de-janeiro/festas/tommax-sunset-sessions-leblon-27-dez"
+  tsBoho1227: "https://tasendo.com.br/rio-de-janeiro/festas/tommax-sunset-sessions-leblon-27-dez",
+  tsParque1212: "https://tasendo.com.br/rio-de-janeiro/festas/parque-funk-doc-12-12",
+  tsVisaovidigal1212: "https://tasendo.com.br/rio-de-janeiro/festas/rebola-sobe-e-desce-12-12-no-visao",
+  tsMauacba1212: "https://tasendo.com.br/rio-de-janeiro/festas/puro-suco-brasil-em-estado-de-festa",
+  tsMauacba1218: "https://tasendo.com.br/rio-de-janeiro/festas/de-sainha-funkhall-ate-o-sol-nascer",
+  tsLadeira1218: "https://tasendo.com.br/rio-de-janeiro/festas/mombojo-no-rio-de-janeiro",
+  tsVisaovidigal1218: "https://tasendo.com.br/rio-de-janeiro/festas/baile-do-pretin-crocante-all-white-edition",
+  tsParque1219: "https://tasendo.com.br/rio-de-janeiro/festas/parque-funk-sessions-19-12",
+  tsDemocraticos1219: "https://tasendo.com.br/rio-de-janeiro/festas/noise-democracy-dina-summer-live-local-suicide-dj-set",
+  tsPasseio1226: "https://tasendo.com.br/rio-de-janeiro/festas/funkao-zigao-fp-do-trem-bala-maneirinho-e-convidados",
+  tsParque1226: "https://tasendo.com.br/rio-de-janeiro/festas/parque-parque-baile-convida-mc-th-26-12",
+  tsAgyto1226: "https://tasendo.com.br/rio-de-janeiro/festas/afro-love-n-02-last-last-tareq-s-birthday",
+  tsJockey1228: "https://tasendo.com.br/rio-de-janeiro/festas/tropi-pre-reveillon-no-rio-exc-jockey-club-gavea",
+  tsMam1228: "https://tasendo.com.br/rio-de-janeiro/festas/matue-leall-rio-de-janeiro-mam-prereveillon",
+  tsAxiamarina1228: "https://tasendo.com.br/rio-de-janeiro/festas/undr-rio-2026",
+  tsUrca1228: "https://tasendo.com.br/rio-de-janeiro/festas/sky-sunrise-rio-de-janeiro-28-12-2026"
 };
 
 const CATS = {
@@ -638,7 +653,11 @@ const V = [
  {id:"mocamba", n:"Mocamba Livre", b:"Gamboa", r:"centro", t:"casa", a:"Rua do Livramento, 98", lat:-22.8968, lng:-43.1885},
  {id:"trauma", n:"Trauma", b:"Centro", r:"centro", t:"boate", a:"Rua do Carmo, 58", lat:-22.9035, lng:-43.1770},
  {id:"tamborzao", n:"Tamborzão Night's", b:"Centro", r:"centro", t:"casa", a:"Rua da Conceição, 168", lat:-22.9010, lng:-43.1810},
- {id:"lido", n:"Praça do Lido", b:"Copacabana", r:"sul", t:"praca", a:"Praça do Lido", lat:-22.9640, lng:-43.1750}
+ {id:"lido", n:"Praça do Lido", b:"Copacabana", r:"sul", t:"praca", a:"Praça do Lido", lat:-22.9640, lng:-43.1750},
+ {id:"parque", n:"Parque Bar", b:"Lagoa", r:"sul", t:"lounge", a:"Parque dos Patins, Av. Borges de Medeiros", lat:-22.9745, lng:-43.2165},
+ {id:"mauacba", n:"Mauacba Skate Coffee", b:"Centro", r:"centro", t:"casa", a:"Praça XV de Novembro, 21", lat:-22.9030, lng:-43.1748},
+ {id:"ladeira", n:"Galpão Ladeira das Artes", b:"Cosme Velho", r:"sul", t:"casa", a:"Rua Conselheiro Lampreia, 225", lat:-22.9405, lng:-43.1995},
+ {id:"democraticos", n:"Clube dos Democráticos", b:"Lapa", r:"centro", t:"clube", a:"Rua Riachuelo, 91", lat:-22.9128, lng:-43.1838}
 ];
 
 const SEG = [];
@@ -653,7 +672,7 @@ const E = [
  {id:"amazonicas", v:"ccbb", t:"Exposição Amazônicas: poéticas femininas", c:["cultura"], d:[6,0], h:"09:00", p:"Consulte", ck:1, dur:11, de:"2026-09-02", ate:"2026-11-16", s:"ccbb", x:"Últimos dias: a mostra fica no CCBB até 16/11."}
 ];
 
-// Datas únicas conferidas entre 04/11 e 10/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
+// Datas únicas conferidas entre 04/11 e 11/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
 const D = [
  {id:"d-casacarnaval-1211", dt:"2026-12-11", v:"casacarnaval", t:"Baile Charme Essência Black", c:["charme"], h:"17:00", p:"R$ 10", dur:5, s:"tsCasacarnaval1211", x:"Segunda edição do baile charme com o grupo Essência Black."},
  {id:"d-visaovidigal-1211", dt:"2026-12-11", v:"visaovidigal", t:"Rave in Rio: um ano", c:["eletronica"], h:"18:00", p:"A partir de R$ 20", dur:8, s:"tsVisaovidigal1211", x:"A festa comemora um ano no Vidigal, onde começou."},
@@ -665,19 +684,25 @@ const D = [
  {id:"d-boho-1212", dt:"2026-12-12", v:"boho", t:"Tommax Sunset Sessions", c:["eletronica"], h:"16:00", p:"A partir de R$ 100", dur:6, s:"tsBoho1212", x:"Edição beira-mar para ver o pôr do sol com música eletrônica."},
  {id:"d-arenabangu-1212", dt:"2026-12-12", v:"arenabangu", t:"Jorge Vercillo", c:["show"], h:"19:00", p:"A partir de R$ 32,49", dur:5, s:"tsArenabangu1212", x:"Show completo com abertura da banda Notturnia, nos 4 anos da Arena Bangu. 19h é a abertura dos portões."},
  {id:"d-jockey-1212", dt:"2026-12-12", v:"jockey", t:"Jota Quest", c:["show"], h:"20:00", p:"A partir de R$ 120", dur:3, s:"tsJockey1212", x:"Show da banda na Brava Arena Jockey."},
+ {id:"d-visaovidigal-1212", dt:"2026-12-12", v:"visaovidigal", t:"Rebola, Sobe e Desce: Crazy Party e Revoada", c:["funk", "festa"], h:"20:00", p:"A partir de R$ 15", dur:6, s:"tsVisaovidigal1212", x:"Colaboração entre a Crazy Party (BR) e a Revoada (PT) no Visão Vidigal."},
  {id:"d-fundicao-1212", dt:"2026-12-12", v:"fundicao", t:"Carol Biazin: Odeio Muito a Despedida", c:["show"], h:"21:00", p:"A partir de R$ 130", dur:3, s:"tsFundicao1212", x:"Show da cantora na Fundição Progresso."},
+ {id:"d-parque-1212", dt:"2026-12-12", v:"parque", t:"Parque: Funk.Doc", c:["funk"], h:"21:00", p:"A partir de R$ 45", dur:5, s:"tsParque1212", x:"Festa de funk ao ar livre no Parque dos Patins, na Lagoa."},
  {id:"d-qualistage-1212", dt:"2026-12-12", v:"qualistage", t:"Maurício Manieri", c:["show"], h:"21:30", p:"A partir de R$ 75", dur:3, s:"tsQualistage1212", x:"Show do cantor na Qualistage."},
  {id:"d-urca-1212", dt:"2026-12-12", v:"urca", t:"Blitz e Nenhum de Nós: Noites de Verão", c:["show"], h:"22:00", p:"A partir de R$ 190", dur:4, s:"tsUrca1212", x:"Noite de rock nacional com as duas bandas no alto do Morro da Urca."},
  {id:"d-dedge-1212", dt:"2026-12-12", v:"dedge", t:"D-Edge Rio apresenta Innersounds", c:["eletronica"], h:"23:00", p:"Consulte", dur:6, s:"tsDedge1212", x:"Noite da Innersounds no clube da Zona Portuária."},
  {id:"d-club63-1212", dt:"2026-12-12", v:"club63", t:"Girls Techno Club #4", c:["eletronica"], h:"23:00", p:"A partir de R$ 30", dur:6, s:"tsClub631212", x:"Quarta edição da festa de techno no Humaitá."},
  {id:"d-agyto-1212", dt:"2026-12-12", v:"agyto", t:"Rock de Pai Divorciado: estreia", c:["festa"], h:"23:00", p:"A partir de R$ 26,49", dur:5, s:"tsAgyto1212", x:"Festa de estreia só com rock, na Lapa."},
+ {id:"d-mauacba-1212", dt:"2026-12-12", v:"mauacba", t:"Puro Suco: Brasil em Estado de Festa", c:["festa"], h:"23:00", p:"Grátis", f:1, ck:1, dur:6, s:"tsMauacba1212", x:"MPB, brasilidade, pop, funk e eletrohits até amanhecer, na Praça XV."},
  {id:"d-fundicao-1213", dt:"2026-12-13", v:"fundicao", t:"Céu na Terra: ensaio aberto", c:["festa", "cultura"], h:"11:00", p:"A partir de R$ 30", dur:5, s:"tsFundicao1213", x:"Começa a temporada de ensaios abertos do bloco, prévia do repertório do Carnaval."},
  {id:"d-arenabangu-1213", dt:"2026-12-13", v:"arenabangu", t:"Alexandre Pires", c:["show"], h:"17:00", p:"A partir de R$ 52,25", dur:5, s:"tsArenabangu1213", x:"Show completo e DJs nos 4 anos da Arena Bangu. 17h é a abertura dos portões."},
  {id:"d-sacadura-1213", dt:"2026-12-13", v:"sacadura", t:"Testament, Municipal Waste e Immolation", c:["show"], h:"18:00", p:"A partir de R$ 300", dur:5, s:"tsSacadura1213", x:"Turnê conjunta das três bandas de metal."},
  {id:"d-planet-1213", dt:"2026-12-13", v:"planet", t:"Black Soul Power", c:["charme", "festa"], h:"18:00", p:"Grátis", f:1, ck:1, dur:6, s:"tsPlanet1213", x:"Clássicos da black music em três andares, com pista e karaokê."},
  {id:"d-experience-1214", dt:"2026-12-14", v:"experience", t:"Medulla", c:["show"], h:"19:00", p:"A partir de R$ 35", dur:3, s:"tsExperience1214", x:"Show da banda na série Tranquilo Apresenta."},
+ {id:"d-visaovidigal-1218", dt:"2026-12-18", v:"visaovidigal", t:"Baile do Pretin Crocante: All White", c:["funk", "festa"], h:"18:00", p:"A partir de R$ 40", ck:1, dur:6, s:"tsVisaovidigal1218", x:"Edição all white do Baile do Pretin Crocante; vá de branco."},
  {id:"d-circo-1218", dt:"2026-12-18", v:"circo", t:"Matanza Ritual Fest", c:["show"], h:"20:00", p:"A partir de R$ 80", dur:5, s:"tsCirco1218", x:"Noite de rock pesado na lona do Circo Voador."},
  {id:"d-jockey-1218", dt:"2026-12-18", v:"jockey", t:"Lenine", c:["show"], h:"20:00", p:"A partir de R$ 70", dur:3, s:"tsJockey1218", x:"Show do cantor na Brava Arena Jockey."},
+ {id:"d-ladeira-1218", dt:"2026-12-18", v:"ladeira", t:"Mombojó: turnê Solar", c:["show"], h:"20:30", p:"A partir de R$ 50", dur:3, s:"tsLadeira1218", x:"A banda pernambucana Mombojó traz a turnê do álbum Solar e os 25 anos de carreira. Bar abre às 19h."},
+ {id:"d-mauacba-1218", dt:"2026-12-18", v:"mauacba", t:"De Sainha: Funkhall até o sol nascer", c:["funk", "festa"], h:"21:00", p:"A partir de R$ 40", dur:7, s:"tsMauacba1218", x:"Noite de funkhall com Dabren, Paloma, Petrolatii e 22Zayna."},
  {id:"d-trauma-1218", dt:"2026-12-18", v:"trauma", t:"Noites de Funk com Ramemes, Gavi e Kbral", c:["funk"], h:"22:00", p:"A partir de R$ 20", dur:5, s:"tsTrauma1218", x:"Residência mensal do Trauma dedicada ao funk brasileiro."},
  {id:"d-dedge-1218", dt:"2026-12-18", v:"dedge", t:"In da Club com Victor Ruiz", c:["eletronica"], h:"23:00", p:"Consulte", dur:6, s:"tsDedge1218", x:"O DJ de techno no clube da Zona Portuária."},
  {id:"d-boho-1219", dt:"2026-12-19", v:"boho", t:"Tommax Sunset Sessions", c:["eletronica"], h:"16:00", p:"A partir de R$ 100", dur:6, s:"tsBoho1219", x:"Edição beira-mar para ver o pôr do sol com música eletrônica."},
@@ -686,18 +711,27 @@ const D = [
  {id:"d-passeio-1219", dt:"2026-12-19", v:"passeio", t:"Lapa Black com Ebony", c:["show", "charme"], h:"20:00", p:"A partir de R$ 13,99", dur:5, s:"tsPasseio1219", x:"Último Lapa Black do ano, com a rapper Ebony no Passeio Público."},
  {id:"d-tamborzao-1219", dt:"2026-12-19", v:"tamborzao", t:"Tamborzão Night's: último do ano", c:["funk", "festa"], h:"20:00", p:"A partir de R$ 55", dur:6, s:"tsTamborzao1219", x:"Samba, forró e funk na casa nova da festa."},
  {id:"d-fundicao-1219", dt:"2026-12-19", v:"fundicao", t:"Cone Crew Diretoria 20 anos", c:["show"], h:"21:00", p:"A partir de R$ 140", dur:4, s:"tsFundicao1219", x:"O grupo de rap nascido nas pistas de skate da Zona Oeste comemora 20 anos."},
+ {id:"d-parque-1219", dt:"2026-12-19", v:"parque", t:"Parque: Funk Sessions", c:["funk"], h:"21:00", p:"A partir de R$ 45", dur:5, s:"tsParque1219", x:"Noite de funk à beira da Lagoa, no Parque dos Patins."},
  {id:"d-qualistage-1219", dt:"2026-12-19", v:"qualistage", t:"Di Ferrero e Charlie Brown Jr.", c:["show"], h:"22:00", p:"A partir de R$ 97,50", dur:3, s:"tsQualistage1219", x:"Show na Qualistage."},
  {id:"d-urca-1219", dt:"2026-12-19", v:"urca", t:"Delacruz e Adame: Noites de Verão", c:["show"], h:"22:00", p:"A partir de R$ 220", dur:4, s:"tsUrca1219", x:"Show no alto do Morro da Urca."},
  {id:"d-estnet-1219", dt:"2026-12-19", v:"estnet", t:"Me Chama de Pop: última do ano", c:["festa"], h:"23:00", p:"R$ 28,99", dur:5, s:"tsEstnet1219", x:"Última edição do ano da festa de pop."},
+ {id:"d-democraticos-1219", dt:"2026-12-19", v:"democraticos", t:"Noise Democracy: Dina Summer (live) e Local Suicide", c:["eletronica"], h:"23:00", p:"A partir de R$ 60", dur:6, s:"tsDemocraticos1219", x:"Summer Goth com live inédito de Dina Summer (Berlim), DJ set do Local Suicide e Subterrânea DJs."},
  {id:"d-mocamba-1220", dt:"2026-12-20", v:"mocamba", t:"Baile do Corello: aniversário do Papa do Charme", c:["charme"], h:"14:00", p:"A partir de R$ 28,99", dur:8, s:"tsMocamba1220", x:"DJ Corello comemora o aniversário com DJ Fish e Fabio R&B, tocando charme, R&B e hip hop."},
  {id:"d-qualistage-1220", dt:"2026-12-20", v:"qualistage", t:"Rodrigo Teaser", c:["show"], h:"19:00", p:"A partir de R$ 75", dur:3, s:"tsQualistage1220", x:"Show do cantor na Qualistage."},
  {id:"d-lido-1226", dt:"2026-12-26", v:"lido", t:"Rock 80 Festival Copacabana", c:["show"], h:"12:00", p:"Ingresso solidário", f:1, ck:1, dur:9, s:"tsLido1226", x:"Dez bandas e DJ tocando rock dos anos 80 na Praça do Lido, em 26 e 27/12."},
  {id:"d-arvrao-1226", dt:"2026-12-26", v:"arvrao", t:"Dipropósito", c:["show"], h:"16:00", p:"R$ 33", dur:6, s:"tsArvrao1226", x:"Tarde de pagode no alto do Vidigal."},
  {id:"d-circo-1226", dt:"2026-12-26", v:"circo", t:"TZ da Coronel: Lado Mau", c:["funk", "show"], h:"20:00", p:"A partir de R$ 70", dur:5, s:"tsCirco1226", x:"Estreia do show Lado Mau, com Luccas Carlos, Senndy e outros convidados."},
+ {id:"d-passeio-1226", dt:"2026-12-26", v:"passeio", t:"Funkão: Zigão, FP do Trem Bala e Maneirinho", c:["funk"], h:"20:00", p:"Grátis", f:1, dur:6, s:"tsPasseio1226", x:"Baile gratuito na Lapa com Zigão, FP do Trem Bala, Maneirinho e convidados."},
+ {id:"d-parque-1226", dt:"2026-12-26", v:"parque", t:"Parque Baile convida MC TH", c:["funk"], h:"21:00", p:"A partir de R$ 45", dur:5, s:"tsParque1226", x:"MC TH canta seus hits de funk no Parque Baile, na Lagoa."},
  {id:"d-viaduto-1226", dt:"2026-12-26", v:"viaduto", t:"Último Baile Charme do Viaduto de 2026", c:["charme"], h:"22:00", p:"A partir de R$ 44", rep:["viaduto"], dur:7, s:"tsViaduto1226", x:"O último baile do ano no Dutão."},
  {id:"d-dedge-1226", dt:"2026-12-26", v:"dedge", t:"D-Edge Rio apresenta Patrice Bäumel", c:["eletronica"], h:"23:00", p:"Consulte", dur:6, s:"tsDedge1226", x:"O DJ holandês no clube da Zona Portuária."},
+ {id:"d-agyto-1226", dt:"2026-12-26", v:"agyto", t:"Afro Love nº 2: DJ Tareq, Júlio Rodrigues e 22Zayna", c:["festa", "funk"], h:"23:00", p:"Consulte", ck:1, dur:6, s:"tsAgyto1226", x:"Amapiano, afro, funk, shatta e bouyon, das 23h às 5h. Dress code laranja e branco."},
  {id:"d-boho-1227", dt:"2026-12-27", v:"boho", t:"Tommax Sunset Sessions", c:["eletronica"], h:"16:00", p:"A partir de R$ 125", dur:6, s:"tsBoho1227", x:"Edição beira-mar para ver o pôr do sol com música eletrônica."},
- {id:"d-urca-1227", dt:"2026-12-27", v:"urca", t:"Rara Alto Verão", c:["eletronica", "festa"], h:"21:00", p:"A partir de R$ 150", dur:6, s:"tsUrca1227", x:"Edição de verão da festa no Pão de Açúcar."}
+ {id:"d-urca-1227", dt:"2026-12-27", v:"urca", t:"Rara Alto Verão", c:["eletronica", "festa"], h:"21:00", p:"A partir de R$ 150", dur:6, s:"tsUrca1227", x:"Edição de verão da festa no Pão de Açúcar."},
+ {id:"d-jockey-1228", dt:"2026-12-28", v:"jockey", t:"Tropí: pré-réveillon no Jockey", c:["eletronica", "festa"], h:"20:00", p:"A partir de R$ 43", ck:1, dur:6, s:"tsJockey1228", x:"Festa de pré-réveillon no EXC, no Jockey Club da Gávea."},
+ {id:"d-axiamarina-1228", dt:"2026-12-28", v:"axiamarina", t:"Undr Rio 2026", c:["eletronica"], h:"21:00", p:"Consulte", ck:1, dur:7, s:"tsAxiamarina1228", x:"Primeira edição carioca da Undr, open air de música eletrônica na Marina da Glória."},
+ {id:"d-mam-1228", dt:"2026-12-28", v:"mam", t:"Matuê e LeaLL: pré-réveillon", c:["show"], h:"22:00", p:"A partir de R$ 98", ck:1, dur:5, s:"tsMam1228", x:"Matuê e LeaLL, nomes do trap e do rap nacional, com DJs nos Jardins do MAM."},
+ {id:"d-urca-1228", dt:"2026-12-28", v:"urca", t:"SkySunrise: pré-réveillon", c:["eletronica"], h:"22:00", p:"A partir de R$ 140", dur:8, s:"tsUrca1228", x:"Festa que vai até o nascer do sol no SkyPark do Morro da Urca."}
 ];
 
 const ALL = E.concat(D);
@@ -1057,7 +1091,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Datas conferidas em 10/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
+  const note = `<p class="note"><b>Datas conferidas em 11/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
   const msg = ST.when==="agora" ? "Nada rolando agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");
