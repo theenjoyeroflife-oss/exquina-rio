@@ -343,7 +343,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 13/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
+    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 14/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
     <p>Data, horário e preço mudam. <b>a def.</b> quer dizer horário a confirmar no ingresso, e <b>necessário confirmar</b> pede checagem antes de sair.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -584,7 +584,10 @@ const SRC = {
   tsPasseio1230: "https://tasendo.com.br/rio-de-janeiro/festas/rastro-de-cobra-brasil-no-veneno-pre-reveillon-rj",
   tsFarmasi1230: "https://tasendo.com.br/rio-de-janeiro/festas/guapo-6-anos-rio-de-janeiro",
   tsAmanha1230: "https://tasendo.com.br/rio-de-janeiro/festas/rave-the-world",
-  tsUrca1230: "https://tasendo.com.br/rio-de-janeiro/festas/body-soul-transcend-rio-de-janeiro-30-12-2026"
+  tsUrca1230: "https://tasendo.com.br/rio-de-janeiro/festas/body-soul-transcend-rio-de-janeiro-30-12-2026",
+  tsVisaovidigal1231: "https://tasendo.com.br/rio-de-janeiro/festas/baile-do-visao-ano-novo",
+  tsArvrao1231: "https://tasendo.com.br/rio-de-janeiro/festas/reveillon-do-mirante-2027-magia-da-vida",
+  tsAldeia1231: "https://tasendo.com.br/rio-de-janeiro/festas/reveillon-aldeia-2027"
 };
 
 const CATS = {
@@ -682,12 +685,8 @@ const E = [
  {id:"amazonicas", v:"ccbb", t:"Exposição Amazônicas: poéticas femininas", c:["cultura"], d:[6,0], h:"09:00", p:"Consulte", ck:1, dur:11, de:"2026-09-02", ate:"2026-11-16", s:"ccbb", x:"Últimos dias: a mostra fica no CCBB até 16/11."}
 ];
 
-// Datas únicas conferidas entre 04/11 e 13/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
+// Datas únicas conferidas entre 04/11 e 14/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
 const D = [
- {id:"d-fundicao-1213", dt:"2026-12-13", v:"fundicao", t:"Céu na Terra: ensaio aberto", c:["festa", "cultura"], h:"11:00", p:"A partir de R$ 30", dur:5, s:"tsFundicao1213", x:"Começa a temporada de ensaios abertos do bloco, prévia do repertório do Carnaval."},
- {id:"d-arenabangu-1213", dt:"2026-12-13", v:"arenabangu", t:"Alexandre Pires", c:["show"], h:"17:00", p:"A partir de R$ 52,25", dur:5, s:"tsArenabangu1213", x:"Show completo e DJs nos 4 anos da Arena Bangu. 17h é a abertura dos portões."},
- {id:"d-sacadura-1213", dt:"2026-12-13", v:"sacadura", t:"Testament, Municipal Waste e Immolation", c:["show"], h:"18:00", p:"A partir de R$ 300", dur:5, s:"tsSacadura1213", x:"Turnê conjunta das três bandas de metal."},
- {id:"d-planet-1213", dt:"2026-12-13", v:"planet", t:"Black Soul Power", c:["charme", "festa"], h:"18:00", p:"Grátis", f:1, ck:1, dur:6, s:"tsPlanet1213", x:"Clássicos da black music em três andares, com pista e karaokê."},
  {id:"d-experience-1214", dt:"2026-12-14", v:"experience", t:"Medulla", c:["show"], h:"19:00", p:"A partir de R$ 35", dur:3, s:"tsExperience1214", x:"Show da banda na série Tranquilo Apresenta."},
  {id:"d-visaovidigal-1218", dt:"2026-12-18", v:"visaovidigal", t:"Baile do Pretin Crocante: All White", c:["funk", "festa"], h:"18:00", p:"A partir de R$ 40", ck:1, dur:6, s:"tsVisaovidigal1218", x:"Edição all white do Baile do Pretin Crocante; vá de branco."},
  {id:"d-circo-1218", dt:"2026-12-18", v:"circo", t:"Matanza Ritual Fest", c:["show"], h:"20:00", p:"A partir de R$ 80", dur:5, s:"tsCirco1218", x:"Noite de rock pesado na lona do Circo Voador."},
@@ -732,7 +731,10 @@ const D = [
  {id:"d-passeio-1230", dt:"2026-12-30", v:"passeio", t:"Rastro de Cobra: Brasil no Veneno", c:["festa", "funk"], h:"20:00", p:"Grátis", f:1, ck:1, dur:6, s:"tsPasseio1230", x:"Pré-réveillon de ritmos brasileiros, do carimbó ao funk e ao funkhall."},
  {id:"d-farmasi-1230", dt:"2026-12-30", v:"farmasi", t:"Guapo 6 Años: Playground", c:["eletronica", "festa"], h:"20:00", p:"Consulte", ck:1, dur:8, s:"tsFarmasi1230", x:"New Year Festival de aniversário de seis anos da festa Guapo, com tema Playground."},
  {id:"d-amanha-1230", dt:"2026-12-30", v:"amanha", t:"Alok: Rave the World", c:["eletronica"], h:"21:00", p:"A partir de R$ 480", dur:7, s:"tsAmanha1230", x:"Alok traz o Rave the World ao Museu do Amanhã. Portões às 21h."},
- {id:"d-urca-1230", dt:"2026-12-30", v:"urca", t:"Body & Soul Transcend Sky Festival", c:["eletronica"], h:"21:00", p:"A partir de R$ 200", dur:9, s:"tsUrca1230", x:"Quarta edição do Transcend no SkyPark do Morro da Urca, até o último nascer do sol do ano."}
+ {id:"d-urca-1230", dt:"2026-12-30", v:"urca", t:"Body & Soul Transcend Sky Festival", c:["eletronica"], h:"21:00", p:"A partir de R$ 200", dur:9, s:"tsUrca1230", x:"Quarta edição do Transcend no SkyPark do Morro da Urca, até o último nascer do sol do ano."},
+ {id:"d-visaovidigal-1231", dt:"2026-12-31", v:"visaovidigal", t:"Baile do Visão: Ano Novo com Papinho Dabomb, Pique Cigana e Afrolai", c:["funk", "festa"], h:"19:00", p:"A partir de R$ 135", dur:12, s:"tsVisaovidigal1231", x:"Virada de 12 horas com 11 atrações, entre elas Papinho Dabomb, Pique Cigana, Crazy Jeff, Afrolai e DJ Mumu do Tuiti."},
+ {id:"d-arvrao-1231", dt:"2026-12-31", v:"arvrao", t:"Réveillon do Mirante: Magia da Vida", c:["festa"], h:"21:00", p:"A partir de R$ 300", dur:7, s:"tsArvrao1231", x:"Virada no alto do Vidigal, com vista para a queima de fogos de Copacabana."},
+ {id:"d-aldeia-1231", dt:"2026-12-31", v:"aldeia", t:"Réveillon Aldeia 2027", c:["festa"], h:"21:00", p:"A partir de R$ 650", dur:7, s:"tsAldeia1231", x:"Primeira virada da Aldeia Lagoa, com open bar."}
 ];
 
 const ALL = E.concat(D);
@@ -1092,7 +1094,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Datas conferidas em 13/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
+  const note = `<p class="note"><b>Datas conferidas em 14/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
   const msg = ST.when==="agora" ? "Nada rolando agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");

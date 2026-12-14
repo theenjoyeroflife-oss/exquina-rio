@@ -345,7 +345,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta duas coisas: a programação fixa de cada lugar (toda segunda, 1º sábado do mês etc.), recalculada todo dia, e as datas avulsas lidas nos perfis de Instagram e nas agendas das casas (Tá Sendo) em 13/12/2026. Quando um post anuncia a atração de uma noite, ele substitui a linha genérica daquele dia. ≈ marca horário aproximado; "a def." é horário ainda não divulgado; "necessário confirmar" marca programação de fontes mais antigas ou que varia muito.</p>
+    <p><b>Como funciona.</b> A agenda junta duas coisas: a programação fixa de cada lugar (toda segunda, 1º sábado do mês etc.), recalculada todo dia, e as datas avulsas lidas nos perfis de Instagram e nas agendas das casas (Tá Sendo) em 14/12/2026. Quando um post anuncia a atração de uma noite, ele substitui a linha genérica daquele dia. ≈ marca horário aproximado; "a def." é horário ainda não divulgado; "necessário confirmar" marca programação de fontes mais antigas ou que varia muito.</p>
     <p>Rodas de rua cancelam com chuva, mudam de dia e às vezes acabam. Antes de sair, veja o perfil da roda ou da casa. Fontes: Mapa das Rodas de Samba 2025 (Prefeitura do Rio), Riotur, Time Out Rio, Catraca Livre, Diário do Rio, Sopa Cultural, O Globo e outras, linkadas em cada evento.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -694,7 +694,8 @@ const SRC = {
   tsBeco1225: "https://tasendo.com.br/rio-de-janeiro/festas/samba-de-natal-do-beco-com-arruda-e-bota-dende",
   tsClementina1230: "https://tasendo.com.br/rio-de-janeiro/festas/pre-reveillon-do-arlindinho-no-quintal-da-clementina",
   tsBeco1230: "https://tasendo.com.br/rio-de-janeiro/festas/resenha-delcio-luiz-no-beco-do-rato-30-12-2026",
-  tsGema1230: "https://tasendo.com.br/rio-de-janeiro/festas/flavia-saolli-30-12"
+  tsGema1230: "https://tasendo.com.br/rio-de-janeiro/festas/flavia-saolli-30-12",
+  tsBatuq1219: "https://tasendo.com.br/rio-de-janeiro/festas/bom-gosto-e-palitto-na-batuq"
 };
 
 const CATS = {
@@ -974,13 +975,8 @@ const E = [
  {id:"nevadakara", v:"nevada", t:"Karaokê do Nevada", c:["karaoke"], d:[3,4,5,6,0], h:"19:00", p:"Consulte", ck:1, dur:7, s:"nevada", x:"Conhecido como o maior karaokê da Tijuca, com sinuca e cerveja gelada, de quarta a domingo até as 2h."}
 ];
 
-// Datas avulsas conferidas no Tá Sendo em 13/12/2026 (o navegador com o Instagram não estava disponível). rep = eventos fixos que essa data substitui; tbd = horário não divulgado.
+// Datas avulsas conferidas no Tá Sendo em 14/12/2026 (o navegador com o Instagram não estava disponível). rep = eventos fixos que essa data substitui; tbd = horário não divulgado.
 const D = [
- {id:"d-terraco-1213", dt:"2026-12-13", v:"terraco", t:"Nosso Pagode", c:["pagode"], h:"15:00", p:"Grátis até 18h", f:1, dur:7, s:"tsTerraco1213", x:"Das 15h às 22h. Entrada grátis até 18h com retirada de ingresso; depois, couvert."},
- {id:"d-batuq-1213", dt:"2026-12-13", v:"batuq", t:"Sandra de Sá e Jet Samba Black", c:["samba"], h:"16:00", p:"A partir de R$ 27,50", dur:6, s:"tsBatuq1213", x:"Sandra de Sá se apresenta pela primeira vez na BatuQ, com o Jet Samba Black misturando samba e soul."},
- {id:"d-essencia-1213", dt:"2026-12-13", v:"essencia", t:"Samba do Xoxó", c:["samba"], h:"17:00", p:"Consulte", dur:5, s:"tsEssencia1213", x:"Domingo de samba no Cachambi."},
- {id:"d-bottle-1213", dt:"2026-12-13", v:"bottle", t:"Dendê Macêdo: Afro Bossa Jazz", c:["bossa", "jazz"], h:"18:00", p:"R$ 60", rep:["bottle"], dur:3, s:"tsBottle1213", x:"O percussionista e compositor baiano se apresenta com participação de Thaís Fraga."},
- {id:"d-clementina-1213", dt:"2026-12-13", v:"clementina", t:"Suprassumo do Amor com Marquinho Sensação", c:["samba", "pagode"], h:"18:30", p:"R$ 38,99", dur:5, s:"tsClementina1213", x:"Domingo de pagode romântico com convidados especiais."},
  {id:"d-renas-1214", dt:"2026-12-14", v:"renas", t:"Samba do Trabalhador com Moacyr Luz", c:["samba"], h:"16:30", p:"R$ 44", rep:["trab"], dur:5, s:"tsRenas1214", x:"A roda de toda segunda, em local coberto: com chuva, o samba acontece."},
  {id:"d-beco-1214", dt:"2026-12-14", v:"beco", t:"Arlindinho das Antigas", c:["samba"], h:"18:00", p:"R$ 38,99", rep:["arlindinho"], dur:4, s:"tsBeco1214", x:"A roda das segundas, com a Banda Bom Aprendiz."},
  {id:"d-batuq-1215", dt:"2026-12-15", v:"batuq", t:"Dia de Beto: homenagem a Beto Sem Braço", c:["samba"], h:"17:00", p:"A partir de R$ 27,50", dur:6, s:"tsBatuq1215", x:"Tarde de samba na Casinha Amarela em homenagem a Beto Sem Braço."},
@@ -1003,6 +999,7 @@ const D = [
  {id:"d-terraco-1219", dt:"2026-12-19", v:"terraco", t:"Samba de Santo Antônio", c:["samba"], h:"15:00", p:"Grátis até 18h", f:1, dur:7, s:"tsTerraco1219", x:"Das 15h às 22h. Entrada grátis até 18h com retirada de ingresso; depois, couvert."},
  {id:"d-alfa-1219", dt:"2026-12-19", v:"alfa", t:"Encontro das Mães Boêmias com As Saideiras", c:["samba"], h:"15:00", p:"Consulte", dur:5, s:"tsAlfa1219", x:"Roda de samba com As Saideiras pensada para ir com as crianças, que têm oficinas. Última do ano."},
  {id:"d-clementina-1219", dt:"2026-12-19", v:"clementina", t:"Délcio Luiz e Banda Clementina", c:["samba", "pagode"], h:"16:00", p:"Consulte", dur:6, s:"tsClementina1219", x:"Sábado de samba com Délcio Luiz no Quintal da Clementina."},
+ {id:"d-batuq-1219", dt:"2026-12-19", v:"batuq", t:"Bom Gosto e Palitto", c:["pagode", "samba"], h:"16:00", p:"A partir de R$ 27,50", dur:6, s:"tsBatuq1219", x:"O grupo Bom Gosto e Palitto se encontram na roda da Casinha Amarela."},
  {id:"d-beco-1219", dt:"2026-12-19", v:"beco", t:"Arruda", c:["samba"], h:"18:00", p:"A partir de R$ 38,99", rep:["becosabnoite"], dur:7, s:"tsBeco1219", x:"Roda do grupo Arruda, uma das mais concorridas do Rio."},
  {id:"d-pulgas-1219", dt:"2026-12-19", v:"pulgas", t:"Samba dos Guimarães com Resenha Como Antigamente", c:["samba"], h:"19:30", p:"R$ 17,99", dur:4, s:"tsPulgas1219", x:"Roda de sábado no Largo dos Guimarães."},
  {id:"d-scenarium-1219b", dt:"2026-12-19", v:"scenarium", t:"Dandara Alves", c:["samba"], h:"20:00", p:"R$ 30", dur:4, s:"tsScenarium1219b", x:"Noite de samba no casarão da Lavradio."},
@@ -1396,7 +1393,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Atualizado com o Instagram e a agenda das casas em 13/12.</b> Linhas com o selo <b>anunciado no Instagram</b> vieram de posts com data; as demais seguem a programação fixa da roda ou do bar. ≈ é horário aproximado; <b>necessário confirmar</b> pede checagem no perfil antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : " Em cada dia, os eventos seguem a popularidade do gênero no Rio (samba, pagode, bossa nova, rock…), com os <b>botequins</b> na frente."}</p>`;
+  const note = `<p class="note"><b>Atualizado com o Instagram e a agenda das casas em 14/12.</b> Linhas com o selo <b>anunciado no Instagram</b> vieram de posts com data; as demais seguem a programação fixa da roda ou do bar. ≈ é horário aproximado; <b>necessário confirmar</b> pede checagem no perfil antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : " Em cada dia, os eventos seguem a popularidade do gênero no Rio (samba, pagode, bossa nova, rock…), com os <b>botequins</b> na frente."}</p>`;
   const msg = ST.when==="agora" ? "Nenhuma roda no ar agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");
