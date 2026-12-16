@@ -343,7 +343,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 15/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
+    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 16/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
     <p>Data, horário e preço mudam. <b>a def.</b> quer dizer horário a confirmar no ingresso, e <b>necessário confirmar</b> pede checagem antes de sair.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -588,7 +588,11 @@ const SRC = {
   tsVisaovidigal1231: "https://tasendo.com.br/rio-de-janeiro/festas/baile-do-visao-ano-novo",
   tsArvrao1231: "https://tasendo.com.br/rio-de-janeiro/festas/reveillon-do-mirante-2027-magia-da-vida",
   tsAldeia1231: "https://tasendo.com.br/rio-de-janeiro/festas/reveillon-aldeia-2027",
-  tsVisaovidigal1219: "https://tasendo.com.br/rio-de-janeiro/festas/wanna-make-noise-laje-room-at-visao-vidigal-ii"
+  tsVisaovidigal1219: "https://tasendo.com.br/rio-de-janeiro/festas/wanna-make-noise-laje-room-at-visao-vidigal-ii",
+  tsMaracana1220: "https://tasendo.com.br/rio-de-janeiro/festas/xuxa-o-ultimo-voo-da-nave-rj-hospitalidade",
+  tsArvrao0101: "https://tasendo.com.br/rio-de-janeiro/festas/rodriguinho-no-mirante-do-arvrao",
+  tsPortalrio0101: "https://tasendo.com.br/rio-de-janeiro/festas/01-01-portal-rio-convida-pocah-1-show-de-2027-mega-open-bar",
+  tsArvrao0102: "https://tasendo.com.br/rio-de-janeiro/festas/revelacao-bokaloka-no-mirante-do-arvrao"
 };
 
 const CATS = {
@@ -671,7 +675,8 @@ const V = [
  {id:"parque", n:"Parque Bar", b:"Lagoa", r:"sul", t:"lounge", a:"Parque dos Patins, Av. Borges de Medeiros", lat:-22.9745, lng:-43.2165},
  {id:"mauacba", n:"Mauacba Skate Coffee", b:"Centro", r:"centro", t:"casa", a:"Praça XV de Novembro, 21", lat:-22.9030, lng:-43.1748},
  {id:"ladeira", n:"Galpão Ladeira das Artes", b:"Cosme Velho", r:"sul", t:"casa", a:"Rua Conselheiro Lampreia, 225", lat:-22.9405, lng:-43.1995},
- {id:"democraticos", n:"Clube dos Democráticos", b:"Lapa", r:"centro", t:"clube", a:"Rua Riachuelo, 91", lat:-22.9128, lng:-43.1838}
+ {id:"democraticos", n:"Clube dos Democráticos", b:"Lapa", r:"centro", t:"clube", a:"Rua Riachuelo, 91", lat:-22.9128, lng:-43.1838},
+ {id:"maracana", n:"Estádio do Maracanã", b:"Maracanã", r:"norte", t:"arena", a:"Av. Pres. Castelo Branco, Portão 3", lat:-22.9122, lng:-43.2302}
 ];
 
 const SEG = [];
@@ -686,7 +691,7 @@ const E = [
  {id:"amazonicas", v:"ccbb", t:"Exposição Amazônicas: poéticas femininas", c:["cultura"], d:[6,0], h:"09:00", p:"Consulte", ck:1, dur:11, de:"2026-09-02", ate:"2026-11-16", s:"ccbb", x:"Últimos dias: a mostra fica no CCBB até 16/11."}
 ];
 
-// Datas únicas conferidas entre 04/11 e 15/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
+// Datas únicas conferidas entre 04/11 e 16/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
 const D = [
  {id:"d-visaovidigal-1218", dt:"2026-12-18", v:"visaovidigal", t:"Baile do Pretin Crocante: All White", c:["funk", "festa"], h:"18:00", p:"A partir de R$ 40", ck:1, dur:6, s:"tsVisaovidigal1218", x:"Edição all white do Baile do Pretin Crocante; vá de branco."},
  {id:"d-circo-1218", dt:"2026-12-18", v:"circo", t:"Matanza Ritual Fest", c:["show"], h:"20:00", p:"A partir de R$ 80", dur:5, s:"tsCirco1218", x:"Noite de rock pesado na lona do Circo Voador."},
@@ -710,6 +715,7 @@ const D = [
  {id:"d-mocamba-1220", dt:"2026-12-20", v:"mocamba", t:"Baile do Corello: aniversário do Papa do Charme", c:["charme"], h:"14:00", p:"A partir de R$ 28,99", dur:8, s:"tsMocamba1220", x:"DJ Corello comemora o aniversário com DJ Fish e Fabio R&B, tocando charme, R&B e hip hop."},
  {id:"d-qualistage-1220", dt:"2026-12-20", v:"qualistage", t:"Rodrigo Teaser", c:["show"], h:"19:00", p:"A partir de R$ 75", dur:3, s:"tsQualistage1220", x:"Show do cantor na Qualistage."},
  {id:"d-parque-1220", dt:"2026-12-20", v:"parque", t:"Parque: Vidinha de Balada", c:["festa"], h:"19:00", p:"A partir de R$ 45", dur:5, s:"tsParque1220", x:"Festa ao ar livre no Parque dos Patins, na Lagoa."},
+ {id:"d-maracana-1220", dt:"2026-12-20", v:"maracana", t:"Xuxa: O Último Voo da Nave", c:["show"], h:"19:00", p:"Consulte", ck:1, dur:4, s:"tsMaracana1220", x:"Show de despedida da Xuxa no Maracanã. Portões abrem às 16h."},
  {id:"d-lido-1226", dt:"2026-12-26", v:"lido", t:"Rock 80 Festival Copacabana", c:["show"], h:"12:00", p:"Ingresso solidário", f:1, ck:1, dur:9, s:"tsLido1226", x:"Dez bandas e DJ tocando rock dos anos 80 na Praça do Lido, em 26 e 27/12."},
  {id:"d-arvrao-1226", dt:"2026-12-26", v:"arvrao", t:"Dipropósito", c:["show"], h:"16:00", p:"R$ 33", dur:6, s:"tsArvrao1226", x:"Tarde de pagode no alto do Vidigal."},
  {id:"d-circo-1226", dt:"2026-12-26", v:"circo", t:"TZ da Coronel: Lado Mau", c:["funk", "show"], h:"20:00", p:"A partir de R$ 70", dur:5, s:"tsCirco1226", x:"Estreia do show Lado Mau, com Luccas Carlos, Senndy e outros convidados."},
@@ -735,7 +741,10 @@ const D = [
  {id:"d-urca-1230", dt:"2026-12-30", v:"urca", t:"Body & Soul Transcend Sky Festival", c:["eletronica"], h:"21:00", p:"A partir de R$ 200", dur:9, s:"tsUrca1230", x:"Quarta edição do Transcend no SkyPark do Morro da Urca, até o último nascer do sol do ano."},
  {id:"d-visaovidigal-1231", dt:"2026-12-31", v:"visaovidigal", t:"Baile do Visão: Ano Novo com Papinho Dabomb, Pique Cigana e Afrolai", c:["funk", "festa"], h:"19:00", p:"A partir de R$ 135", dur:12, s:"tsVisaovidigal1231", x:"Virada de 12 horas com 11 atrações, entre elas Papinho Dabomb, Pique Cigana, Crazy Jeff, Afrolai e DJ Mumu do Tuiti."},
  {id:"d-arvrao-1231", dt:"2026-12-31", v:"arvrao", t:"Réveillon do Mirante: Magia da Vida", c:["festa"], h:"21:00", p:"A partir de R$ 300", dur:7, s:"tsArvrao1231", x:"Virada no alto do Vidigal, com vista para a queima de fogos de Copacabana."},
- {id:"d-aldeia-1231", dt:"2026-12-31", v:"aldeia", t:"Réveillon Aldeia 2027", c:["festa"], h:"21:00", p:"A partir de R$ 650", dur:7, s:"tsAldeia1231", x:"Primeira virada da Aldeia Lagoa, com open bar."}
+ {id:"d-aldeia-1231", dt:"2026-12-31", v:"aldeia", t:"Réveillon Aldeia 2027", c:["festa"], h:"21:00", p:"A partir de R$ 650", dur:7, s:"tsAldeia1231", x:"Primeira virada da Aldeia Lagoa, com open bar."},
+ {id:"d-arvrao-0101", dt:"2027-01-01", v:"arvrao", t:"Rodriguinho", c:["show"], h:"18:30", p:"A partir de R$ 50", ck:1, dur:6, s:"tsArvrao0101", x:"Pagode no primeiro dia do ano no Mirante do Arvrão, no Vidigal."},
+ {id:"d-portalrio-0101", dt:"2027-01-01", v:"portalrio", t:"Pocah: primeiro show de 2027", c:["show", "funk"], h:"23:00", p:"A partir de R$ 80", dur:6, s:"tsPortalrio0101", x:"Show completo da Pocah e duas pistas de funk e pop, com open bar."},
+ {id:"d-arvrao-0102", dt:"2027-01-02", v:"arvrao", t:"Revelação e Bokaloka", c:["show"], h:"16:00", p:"A partir de R$ 60", dur:6, s:"tsArvrao0102", x:"Tarde de pagode com Revelação e Bokaloka no Mirante do Arvrão."}
 ];
 
 const ALL = E.concat(D);
@@ -1095,7 +1104,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Datas conferidas em 15/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
+  const note = `<p class="note"><b>Datas conferidas em 16/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
   const msg = ST.when==="agora" ? "Nada rolando agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");
