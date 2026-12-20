@@ -343,7 +343,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 19/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
+    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 20/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
     <p>Data, horário e preço mudam. <b>a def.</b> quer dizer horário a confirmar no ingresso, e <b>necessário confirmar</b> pede checagem antes de sair.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -597,7 +597,8 @@ const SRC = {
   tsAldeia0102: "https://tasendo.com.br/rio-de-janeiro/festas/aldeia-sabado-02-01",
   tsBosque1228: "https://tasendo.com.br/rio-de-janeiro/festas/28-12-funk-mondays-c-dj-zullu-bosque-bar",
   tsAmanha0103: "https://tasendo.com.br/rio-de-janeiro/festas/s-o-s-sound-of-sunset",
-  tsBosque0104: "https://tasendo.com.br/rio-de-janeiro/festas/04-01-funk-mondays-c-rennan-da-penha-bosque-bar"
+  tsBosque0104: "https://tasendo.com.br/rio-de-janeiro/festas/04-01-funk-mondays-c-rennan-da-penha-bosque-bar",
+  tsManouche0106: "https://tasendo.com.br/rio-de-janeiro/festas/dominic-miller-in-concert-part-ritchie"
 };
 
 const CATS = {
@@ -681,7 +682,8 @@ const V = [
  {id:"mauacba", n:"Mauacba Skate Coffee", b:"Centro", r:"centro", t:"casa", a:"Praça XV de Novembro, 21", lat:-22.9030, lng:-43.1748},
  {id:"ladeira", n:"Galpão Ladeira das Artes", b:"Cosme Velho", r:"sul", t:"casa", a:"Rua Conselheiro Lampreia, 225", lat:-22.9405, lng:-43.1995},
  {id:"democraticos", n:"Clube dos Democráticos", b:"Lapa", r:"centro", t:"clube", a:"Rua Riachuelo, 91", lat:-22.9128, lng:-43.1838},
- {id:"maracana", n:"Estádio do Maracanã", b:"Maracanã", r:"norte", t:"arena", a:"Av. Pres. Castelo Branco, Portão 3", lat:-22.9122, lng:-43.2302}
+ {id:"maracana", n:"Estádio do Maracanã", b:"Maracanã", r:"norte", t:"arena", a:"Av. Pres. Castelo Branco, Portão 3", lat:-22.9122, lng:-43.2302},
+ {id:"manouche", n:"Clube Manouche", b:"Jardim Botânico", r:"sul", t:"casa", a:"Rua Jardim Botânico, 983", lat:-22.9665, lng:-43.2195}
 ];
 
 const SEG = [];
@@ -696,20 +698,8 @@ const E = [
  {id:"amazonicas", v:"ccbb", t:"Exposição Amazônicas: poéticas femininas", c:["cultura"], d:[6,0], h:"09:00", p:"Consulte", ck:1, dur:11, de:"2026-09-02", ate:"2026-11-16", s:"ccbb", x:"Últimos dias: a mostra fica no CCBB até 16/11."}
 ];
 
-// Datas únicas conferidas entre 04/11 e 19/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
+// Datas únicas conferidas entre 04/11 e 20/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
 const D = [
- {id:"d-boho-1219", dt:"2026-12-19", v:"boho", t:"Tommax Sunset Sessions", c:["eletronica"], h:"16:00", p:"A partir de R$ 100", dur:6, s:"tsBoho1219", x:"Edição beira-mar para ver o pôr do sol com música eletrônica."},
- {id:"d-experience-1219", dt:"2026-12-19", v:"experience", t:"John Wayne", c:["show"], h:"18:00", p:"A partir de R$ 50", dur:4, s:"tsExperience1219", x:"Show da banda na Experience Music."},
- {id:"d-circo-1219", dt:"2026-12-19", v:"circo", t:"Barão Vermelho", c:["show"], h:"20:00", p:"A partir de R$ 90", dur:4, s:"tsCirco1219", x:"Show da banda na lona do Circo Voador."},
- {id:"d-passeio-1219", dt:"2026-12-19", v:"passeio", t:"Lapa Black com Ebony", c:["show", "charme"], h:"20:00", p:"A partir de R$ 13,99", dur:5, s:"tsPasseio1219", x:"Último Lapa Black do ano, com a rapper Ebony no Passeio Público."},
- {id:"d-tamborzao-1219", dt:"2026-12-19", v:"tamborzao", t:"Tamborzão Night's: último do ano", c:["funk", "festa"], h:"20:00", p:"A partir de R$ 55", dur:6, s:"tsTamborzao1219", x:"Samba, forró e funk na casa nova da festa."},
- {id:"d-visaovidigal-1219", dt:"2026-12-19", v:"visaovidigal", t:"Laje Room: Bebela Dias, Brenda Cavallini, Gabs The Boy e Romain", c:["eletronica"], h:"20:00", p:"A partir de R$ 40", dur:6, s:"tsVisaovidigal1219", x:"House music na laje do Visão Vidigal."},
- {id:"d-fundicao-1219", dt:"2026-12-19", v:"fundicao", t:"Cone Crew Diretoria 20 anos", c:["show"], h:"21:00", p:"A partir de R$ 140", dur:4, s:"tsFundicao1219", x:"O grupo de rap nascido nas pistas de skate da Zona Oeste comemora 20 anos."},
- {id:"d-parque-1219", dt:"2026-12-19", v:"parque", t:"Parque: Funk Sessions", c:["funk"], h:"21:00", p:"A partir de R$ 45", dur:5, s:"tsParque1219", x:"Noite de funk à beira da Lagoa, no Parque dos Patins."},
- {id:"d-qualistage-1219", dt:"2026-12-19", v:"qualistage", t:"Di Ferrero e Charlie Brown Jr.", c:["show"], h:"22:00", p:"A partir de R$ 97,50", dur:3, s:"tsQualistage1219", x:"Show na Qualistage."},
- {id:"d-urca-1219", dt:"2026-12-19", v:"urca", t:"Delacruz e Adame: Noites de Verão", c:["show"], h:"22:00", p:"A partir de R$ 220", dur:4, s:"tsUrca1219", x:"Show no alto do Morro da Urca."},
- {id:"d-estnet-1219", dt:"2026-12-19", v:"estnet", t:"Me Chama de Pop: última do ano", c:["festa"], h:"23:00", p:"R$ 28,99", dur:5, s:"tsEstnet1219", x:"Última edição do ano da festa de pop."},
- {id:"d-democraticos-1219", dt:"2026-12-19", v:"democraticos", t:"Noise Democracy: Dina Summer (live) e Local Suicide", c:["eletronica"], h:"23:00", p:"A partir de R$ 60", dur:6, s:"tsDemocraticos1219", x:"Summer Goth com live inédito de Dina Summer (Berlim), DJ set do Local Suicide e Subterrânea DJs."},
  {id:"d-mocamba-1220", dt:"2026-12-20", v:"mocamba", t:"Baile do Corello: aniversário do Papa do Charme", c:["charme"], h:"14:00", p:"A partir de R$ 28,99", dur:8, s:"tsMocamba1220", x:"DJ Corello comemora o aniversário com DJ Fish e Fabio R&B, tocando charme, R&B e hip hop."},
  {id:"d-qualistage-1220", dt:"2026-12-20", v:"qualistage", t:"Rodrigo Teaser", c:["show"], h:"19:00", p:"A partir de R$ 75", dur:3, s:"tsQualistage1220", x:"Show do cantor na Qualistage."},
  {id:"d-parque-1220", dt:"2026-12-20", v:"parque", t:"Parque: Vidinha de Balada", c:["festa"], h:"19:00", p:"A partir de R$ 45", dur:5, s:"tsParque1220", x:"Festa ao ar livre no Parque dos Patins, na Lagoa."},
@@ -747,7 +737,8 @@ const D = [
  {id:"d-amanha-0102", dt:"2027-01-02", v:"amanha", t:"Rio Folia", c:["festa"], h:"19:00", p:"A partir de R$ 380", ck:1, dur:7, s:"tsAmanha0102", x:"Primeira edição da festa Rio Folia no Museu do Amanhã. Portões às 19h."},
  {id:"d-aldeia-0102", dt:"2027-01-02", v:"aldeia", t:"Aldeia Sábado", c:["festa"], h:"21:00", p:"A partir de R$ 85", dur:6, s:"tsAldeia0102", x:"Temporada de verão da Aldeia Lagoa, no Parque dos Patins."},
  {id:"d-amanha-0103", dt:"2027-01-03", v:"amanha", t:"S.O.S: Sound of Sunset", c:["eletronica"], h:"16:00", p:"A partir de R$ 290", dur:6, s:"tsAmanha0103", x:"Festa de pôr do sol no Museu do Amanhã. Portões às 16h."},
- {id:"d-bosque-0104", dt:"2027-01-04", v:"bosque", t:"Funk Mondays com Rennan da Penha", c:["funk"], h:"20:00", p:"A partir de R$ 66", dur:5, s:"tsBosque0104", x:"Rennan da Penha comanda a segunda de funk no Bosque Bar."}
+ {id:"d-bosque-0104", dt:"2027-01-04", v:"bosque", t:"Funk Mondays com Rennan da Penha", c:["funk"], h:"20:00", p:"A partir de R$ 66", dur:5, s:"tsBosque0104", x:"Rennan da Penha comanda a segunda de funk no Bosque Bar."},
+ {id:"d-manouche-0106", dt:"2027-01-06", v:"manouche", t:"Dominic Miller com participação de Ritchie", c:["show"], h:"20:00", p:"A partir de R$ 70", dur:3, s:"tsManouche0106", x:"O guitarrista Dominic Miller, parceiro de longa data de Sting, se apresenta com participação de Ritchie."}
 ];
 
 const ALL = E.concat(D);
@@ -1107,7 +1098,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Datas conferidas em 19/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
+  const note = `<p class="note"><b>Datas conferidas em 20/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
   const msg = ST.when==="agora" ? "Nada rolando agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");
