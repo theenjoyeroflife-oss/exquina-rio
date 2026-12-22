@@ -343,7 +343,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 21/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
+    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 22/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
     <p>Data, horário e preço mudam. <b>a def.</b> quer dizer horário a confirmar no ingresso, e <b>necessário confirmar</b> pede checagem antes de sair.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -605,7 +605,10 @@ const SRC = {
   tsMocamba1227: "https://tasendo.com.br/rio-de-janeiro/festas/aniversario-do-papa-do-charme-2026-12-27",
   tsJockey1230: "https://tasendo.com.br/rio-de-janeiro/festas/terraco-do-amor-2026-by-fica-comigo",
   tsEstnet0102: "https://tasendo.com.br/rio-de-janeiro/festas/me-chama-de-pop-especial-anitta-pedro-sampaio-e-luisa-sonza",
-  tsAldeia0105: "https://tasendo.com.br/rio-de-janeiro/festas/good-timez-candyland-com-zigao-05-01"
+  tsAldeia0105: "https://tasendo.com.br/rio-de-janeiro/festas/good-timez-candyland-com-zigao-05-01",
+  tsCirco0108: "https://tasendo.com.br/rio-de-janeiro/festas/bailao-da-mart-nalia-no-circo-voador",
+  tsBosque0108: "https://tasendo.com.br/rio-de-janeiro/festas/08-01-bosque-vacation-c-dj-zigao-sexta-no-bosque",
+  tsTiradentes0108: "https://tasendo.com.br/rio-de-janeiro/festas/festa-taj-mahal-groove-brasileiro"
 };
 
 const CATS = {
@@ -705,9 +708,8 @@ const E = [
  {id:"amazonicas", v:"ccbb", t:"Exposição Amazônicas: poéticas femininas", c:["cultura"], d:[6,0], h:"09:00", p:"Consulte", ck:1, dur:11, de:"2026-09-02", ate:"2026-11-16", s:"ccbb", x:"Últimos dias: a mostra fica no CCBB até 16/11."}
 ];
 
-// Datas únicas conferidas entre 04/11 e 21/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
+// Datas únicas conferidas entre 04/11 e 22/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
 const D = [
- {id:"d-bosque-1221", dt:"2026-12-21", v:"bosque", t:"Funk Mondays 2000 com MC Leozinho", c:["funk"], h:"20:00", p:"A partir de R$ 88", dur:5, s:"tsBosque1221", x:"Segunda de funk dos anos 2000 com MC Leozinho no Bosque Bar."},
  {id:"d-trauma-1223", dt:"2026-12-23", v:"trauma", t:"Banana Gold: 3 anos", c:["eletronica"], h:"22:00", p:"A partir de R$ 30", dur:6, s:"tsTrauma1223", x:"A gravadora e festa Banana Gold comemora três anos com edição especial no Trauma."},
  {id:"d-lido-1226", dt:"2026-12-26", v:"lido", t:"Rock 80 Festival Copacabana", c:["show"], h:"12:00", p:"Ingresso solidário", f:1, ck:1, dur:9, s:"tsLido1226", x:"Dez bandas e DJ tocando rock dos anos 80 na Praça do Lido, em 26 e 27/12."},
  {id:"d-arvrao-1226", dt:"2026-12-26", v:"arvrao", t:"Dipropósito", c:["show"], h:"16:00", p:"R$ 33", dur:6, s:"tsArvrao1226", x:"Tarde de pagode no alto do Vidigal."},
@@ -748,7 +750,10 @@ const D = [
  {id:"d-amanha-0103", dt:"2027-01-03", v:"amanha", t:"S.O.S: Sound of Sunset", c:["eletronica"], h:"16:00", p:"A partir de R$ 290", dur:6, s:"tsAmanha0103", x:"Festa de pôr do sol no Museu do Amanhã. Portões às 16h."},
  {id:"d-bosque-0104", dt:"2027-01-04", v:"bosque", t:"Funk Mondays com Rennan da Penha", c:["funk"], h:"20:00", p:"A partir de R$ 66", dur:5, s:"tsBosque0104", x:"Rennan da Penha comanda a segunda de funk no Bosque Bar."},
  {id:"d-aldeia-0105", dt:"2027-01-05", v:"aldeia", t:"Good Timez: Candyland com Zigão", c:["funk", "festa"], h:"21:00", p:"A partir de R$ 60", dur:5, s:"tsAldeia0105", x:"Line-up com Zigão, Costa e PG France na Aldeia Lagoa."},
- {id:"d-manouche-0106", dt:"2027-01-06", v:"manouche", t:"Dominic Miller com participação de Ritchie", c:["show"], h:"20:00", p:"A partir de R$ 70", dur:3, s:"tsManouche0106", x:"O guitarrista Dominic Miller, parceiro de longa data de Sting, se apresenta com participação de Ritchie."}
+ {id:"d-manouche-0106", dt:"2027-01-06", v:"manouche", t:"Dominic Miller com participação de Ritchie", c:["show"], h:"20:00", p:"A partir de R$ 70", dur:3, s:"tsManouche0106", x:"O guitarrista Dominic Miller, parceiro de longa data de Sting, se apresenta com participação de Ritchie."},
+ {id:"d-circo-0108", dt:"2027-01-08", v:"circo", t:"Bailão da Mart'nália com Baile Charme do DJ Michell", c:["show", "charme"], h:"20:00", p:"A partir de R$ 90", dur:5, s:"tsCirco0108", x:"Mart'nália abre o verão do Circo Voador com seu bailão, e o DJ Michell faz o baile charme."},
+ {id:"d-bosque-0108", dt:"2027-01-08", v:"bosque", t:"Bosque Vacation com DJ Zigão", c:["funk", "festa"], h:"20:00", p:"A partir de R$ 66", dur:5, s:"tsBosque0108", x:"Sexta no Bosque com DJ Zigão, ao ar livre e com vista para o Cristo."},
+ {id:"d-tiradentes-0108", dt:"2027-01-08", v:"tiradentes", t:"Taj Mahal: groove brasileiro", c:["festa"], h:"20:00", p:"Consulte", ck:1, dur:6, s:"tsTiradentes0108", x:"Festa só de música brasileira com groove, de Jorge Ben a Tim Maia, Cassiano e Djavan."}
 ];
 
 const ALL = E.concat(D);
@@ -1108,7 +1113,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Datas conferidas em 21/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
+  const note = `<p class="note"><b>Datas conferidas em 22/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
   const msg = ST.when==="agora" ? "Nada rolando agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");
