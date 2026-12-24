@@ -345,7 +345,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta duas coisas: a programação fixa de cada lugar (toda segunda, 1º sábado do mês etc.), recalculada todo dia, e as datas avulsas lidas nos perfis de Instagram e nas agendas das casas (Tá Sendo) em 23/12/2026. Quando um post anuncia a atração de uma noite, ele substitui a linha genérica daquele dia. ≈ marca horário aproximado; "a def." é horário ainda não divulgado; "necessário confirmar" marca programação de fontes mais antigas ou que varia muito.</p>
+    <p><b>Como funciona.</b> A agenda junta duas coisas: a programação fixa de cada lugar (toda segunda, 1º sábado do mês etc.), recalculada todo dia, e as datas avulsas lidas nos perfis de Instagram e nas agendas das casas (Tá Sendo) em 24/12/2026. Quando um post anuncia a atração de uma noite, ele substitui a linha genérica daquele dia. ≈ marca horário aproximado; "a def." é horário ainda não divulgado; "necessário confirmar" marca programação de fontes mais antigas ou que varia muito.</p>
     <p>Rodas de rua cancelam com chuva, mudam de dia e às vezes acabam. Antes de sair, veja o perfil da roda ou da casa. Fontes: Mapa das Rodas de Samba 2025 (Prefeitura do Rio), Riotur, Time Out Rio, Catraca Livre, Diário do Rio, Sopa Cultural, O Globo e outras, linkadas em cada evento.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -730,7 +730,10 @@ const SRC = {
   tsBarlapa1230: "https://tasendo.com.br/rio-de-janeiro/festas/revelacao-no-bar-da-lapa-2026-12-30",
   tsClementina0103: "https://tasendo.com.br/rio-de-janeiro/festas/renan-oliveira-no-quintal",
   tsCac0109: "https://tasendo.com.br/rio-de-janeiro/festas/samba-da-volta-no-cacique-de-ramos",
-  tsPulgas0109: "https://tasendo.com.br/rio-de-janeiro/festas/samba-dos-guimaraes-com-samba-da-constituicao-2027-01-09"
+  tsPulgas0109: "https://tasendo.com.br/rio-de-janeiro/festas/samba-dos-guimaraes-com-samba-da-constituicao-2027-01-09",
+  tsBarlapa0102: "https://tasendo.com.br/rio-de-janeiro/festas/feijoada-davi-no-bar-da-lapa",
+  tsRenas0104: "https://tasendo.com.br/rio-de-janeiro/festas/moacyr-luz-e-samba-do-trabalhador-04-de-janeiro-o-primeiro-samba-do-ano",
+  tsBarlapa0107: "https://tasendo.com.br/rio-de-janeiro/festas/fundo-de-quintal-no-bar-da-lapa-2027-01-07"
 };
 
 const CATS = {
@@ -1010,12 +1013,8 @@ const E = [
  {id:"nevadakara", v:"nevada", t:"Karaokê do Nevada", c:["karaoke"], d:[3,4,5,6,0], h:"19:00", p:"Consulte", ck:1, dur:7, s:"nevada", x:"Conhecido como o maior karaokê da Tijuca, com sinuca e cerveja gelada, de quarta a domingo até as 2h."}
 ];
 
-// Datas avulsas conferidas no Tá Sendo em 23/12/2026 (o navegador com o Instagram não estava disponível). rep = eventos fixos que essa data substitui; tbd = horário não divulgado.
+// Datas avulsas conferidas no Tá Sendo em 24/12/2026 (o navegador com o Instagram não estava disponível). rep = eventos fixos que essa data substitui; tbd = horário não divulgado.
 const D = [
- {id:"d-scenarium-1223", dt:"2026-12-23", v:"scenarium", t:"Grupo Só Damas", c:["samba"], h:"19:00", p:"R$ 20", dur:4, s:"tsScenarium1223", x:"Noite de samba no casarão da Lavradio."},
- {id:"d-barlapa-1223", dt:"2026-12-23", v:"barlapa", t:"Revelação no Bar da Lapa", c:["pagode", "samba"], h:"19:00", p:"Lote 1 R$ 60", dur:7, s:"tsBarlapa1223", x:"Portas e roda com Bem D+ às 19h; Revelação sobe ao palco à meia-noite."},
- {id:"d-essencia-1223", dt:"2026-12-23", v:"essencia", t:"Pagodinho com Guga Nandes: edição de Natal", c:["pagode"], h:"20:00", p:"Consulte", ck:1, dur:5, s:"tsEssencia1223", x:"Edição especial de Natal do Pagodinho com Guga Nandes, com convidado a anunciar."},
- {id:"d-beco-1223", dt:"2026-12-23", v:"beco", t:"Samba do Xoxó e convidados", c:["samba"], h:"21:00", p:"A partir de R$ 28,99", rep:["becoqua"], dur:4, s:"tsBeco1223", x:"Casa abre às 18h; o samba começa às 21h."},
  {id:"d-renas-1225", dt:"2026-12-25", v:"renas", t:"Natal do Rena com Fruta do Pé", c:["samba"], h:"16:00", p:"R$ 23,99", dur:6, s:"tsRenas1225", x:"Samba autoral no dia de Natal com a roda de raiz da Zona Oeste."},
  {id:"d-batuq-1225", dt:"2026-12-25", v:"batuq", t:"Natal com Pagode do Pig e convidados", c:["pagode"], h:"17:00", p:"Consulte", ck:1, dur:6, s:"tsBatuq1225", x:"O Pagode do Pig e convidados comandam o Natal na Casinha Amarela."},
  {id:"d-clementina-1225", dt:"2026-12-25", v:"clementina", t:"Terreiro de Crioulo canta Samba 90", c:["samba", "pagode"], h:"17:00", p:"A partir de R$ 27,50", dur:6, s:"tsClementina1225", x:"Noite de Natal em homenagem ao samba dos anos 1990; a casa pede para ir de branco."},
@@ -1052,6 +1051,7 @@ const D = [
  {id:"d-gema-0101", dt:"2027-01-01", v:"gema", t:"Família Moadir", c:["samba"], h:"22:00", p:"R$ 35", rep:["gema"], dur:4, s:"tsGema0101", x:"Casa abre às 20h30 e o show começa às 22h."},
  {id:"d-scenarium-0102", dt:"2027-01-02", v:"scenarium", t:"Samba & Feijoada com Nando do Cavaco", c:["samba", "feijoada"], h:"12:00", p:"A partir de R$ 82", rep:["scenfeij"], dur:6, s:"tsScenarium0102", x:"Feijoada e samba ao vivo com Nando do Cavaco; a casa abre às 12h."},
  {id:"d-portela-0102", dt:"2027-01-02", v:"portela", t:"Feijoada da Família Portelense com Mauro Diniz", c:["samba", "feijoada"], h:"12:00", tbd:1, p:"A partir de R$ 30", ck:1, dur:6, s:"tsPortela0102", x:"Primeira feijoada de 2027 na quadra da Portela, com Mauro Diniz e convidados."},
+ {id:"d-barlapa-0102", dt:"2027-01-02", v:"barlapa", t:"Primeira feijoada do ano com samba do Davi", c:["samba", "feijoada"], h:"12:00", p:"R$ 10 · com feijoada R$ 40", dur:6, s:"tsBarlapa0102", x:"Feijoada no prato feito e samba ao vivo com Davi, das 12h às 18h."},
  {id:"d-cac-0102", dt:"2027-01-02", v:"cac", t:"Leandro Sapucahy: Que Nem Antigamente", c:["samba", "pagode"], h:"15:00", p:"A partir de R$ 28,99", dur:6, s:"tsCac0102", x:"Leandro Sapucahy leva ao Cacique o projeto Que Nem Antigamente, com sucessos e clássicos do samba."},
  {id:"d-terraco-0102", dt:"2027-01-02", v:"terraco", t:"Samba do Xoxó e Wander Pires", c:["samba"], h:"15:00", p:"Grátis até 18h com ingresso cortesia · depois couvert", dur:7, s:"tsTerraco0102", x:"Tarde de samba das 15h às 22h no Terraço da Vila, em Vila Isabel."},
  {id:"d-clementina-0102", dt:"2027-01-02", v:"clementina", t:"Délcio Luiz", c:["samba"], h:"16:00", p:"Consulte", ck:1, dur:6, s:"tsClementina0102", x:"Tarde de samba com Délcio Luiz no primeiro sábado do ano."},
@@ -1061,8 +1061,10 @@ const D = [
  {id:"d-terraco-0103", dt:"2027-01-03", v:"terraco", t:"Nosso Pagode", c:["pagode"], h:"15:00", p:"Grátis até 18h com ingresso cortesia · depois couvert", dur:7, s:"tsTerraco0103", x:"Domingo de pagode das 15h às 22h no Terraço da Vila."},
  {id:"d-batuq-0103", dt:"2027-01-03", v:"batuq", t:"Samba das Rosalinas: primeira de 2027", c:["samba"], h:"15:00", p:"A partir de R$ 27,50", dur:6, s:"tsBatuq0103", x:"A roda das Rosalinas, sempre no primeiro domingo do mês na Casinha Amarela."},
  {id:"d-clementina-0103", dt:"2027-01-03", v:"clementina", t:"Renan Oliveira", c:["samba"], h:"16:00", p:"A partir de R$ 38,99", dur:6, s:"tsClementina0103", x:"Renan Oliveira comanda a roda de domingo no Quintal da Clementina."},
+ {id:"d-renas-0104", dt:"2027-01-04", v:"renas", t:"Moacyr Luz e Samba do Trabalhador: o primeiro de 2027", c:["samba"], h:"16:30", p:"A partir de R$ 44", rep:["trab"], dur:6, s:"tsRenas0104", x:"Primeira roda do ano do Samba do Trabalhador; o espaço é coberto e o samba acontece mesmo com chuva."},
  {id:"d-scenarium-0106", dt:"2027-01-06", v:"scenarium", t:"Grupo Arruda", c:["samba"], h:"19:00", p:"A partir de R$ 20", dur:5, s:"tsScenarium0106", x:"O Grupo Arruda faz três sets de cerca de uma hora, com DJ Álvaro entre as apresentações."},
  {id:"d-scenarium-0107", dt:"2027-01-07", v:"scenarium", t:"Enzo Belmonte", c:["samba"], h:"19:00", p:"A partir de R$ 20", dur:5, s:"tsScenarium0107", x:"Enzo Belmonte comanda três sets de cerca de uma hora, com DJ entre as apresentações."},
+ {id:"d-barlapa-0107", dt:"2027-01-07", v:"barlapa", t:"Fundo de Quintal no Bar da Lapa", c:["pagode", "samba"], h:"19:00", p:"A partir de R$ 30", dur:7, s:"tsBarlapa0107", x:"Roda com Favelou a partir das 19h; o Fundo de Quintal sobe ao palco à meia-noite."},
  {id:"d-scenarium-0108", dt:"2027-01-08", v:"scenarium", t:"Diana Rose & Bandashow", c:["samba"], h:"19:00", p:"A partir de R$ 25", dur:5, s:"tsScenarium0108", x:"Diana Rose e Bandashow fazem três sets de cerca de uma hora no Scenarium."},
  {id:"d-gema-0108", dt:"2027-01-08", v:"gema", t:"Enzo Belmonte", c:["samba"], h:"22:00", p:"Consulte", rep:["gema"], dur:4, s:"tsGema0108", x:"Gabriel Versiani abre com voz e violão; o show principal começa às 22h."},
  {id:"d-cac-0109", dt:"2027-01-09", v:"cac", t:"Samba da Volta no Cacique de Ramos", c:["samba"], h:"15:00", p:"A partir de R$ 23,99", dur:6, s:"tsCac0109", x:"A roda do Samba da Volta visita a quadra das tamarineiras do Cacique."},
@@ -1423,7 +1425,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Atualizado com o Instagram e a agenda das casas em 23/12.</b> Linhas com o selo <b>anunciado no Instagram</b> vieram de posts com data; as demais seguem a programação fixa da roda ou do bar. ≈ é horário aproximado; <b>necessário confirmar</b> pede checagem no perfil antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : " Em cada dia, os eventos seguem a popularidade do gênero no Rio (samba, pagode, bossa nova, rock…), com os <b>botequins</b> na frente."}</p>`;
+  const note = `<p class="note"><b>Atualizado com o Instagram e a agenda das casas em 24/12.</b> Linhas com o selo <b>anunciado no Instagram</b> vieram de posts com data; as demais seguem a programação fixa da roda ou do bar. ≈ é horário aproximado; <b>necessário confirmar</b> pede checagem no perfil antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : " Em cada dia, os eventos seguem a popularidade do gênero no Rio (samba, pagode, bossa nova, rock…), com os <b>botequins</b> na frente."}</p>`;
   const msg = ST.when==="agora" ? "Nenhuma roda no ar agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");
