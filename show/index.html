@@ -306,6 +306,25 @@ footer p{margin:0 0 8px; max-width:68ch}
 .adslot-box.vazio{min-height:90px; display:flex; align-items:center; justify-content:center; color:var(--muted); font-size:13px; border-style:dashed}
 .adslot:has(ins[data-ad-status="unfilled"]){display:none}
 .pub-vazio{height:600px; display:flex; align-items:center; justify-content:center; text-align:center; padding:16px; color:var(--muted); font-size:13px; border-style:dashed}
+/* Natal: neve leve, pisca-pisca e gorro no "exquina" (só de 1/12 a 6/1, ver script no fim) */
+.natal-neve{position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:5}
+.piscas{display:none}
+.natal .piscas{display:flex; justify-content:space-between; height:14px; margin:12px 4px -6px; position:relative}
+.natal .piscas::before{content:""; position:absolute; left:0; right:0; top:3px; height:6px; border-top:1.5px solid color-mix(in srgb, var(--ink) 45%, transparent); border-radius:50%}
+.piscas i{width:7px; height:10px; border-radius:50% 50% 45% 45%; margin-top:5px; position:relative; animation:pisca 1.6s ease-in-out infinite}
+.piscas i:nth-child(4n+1){background:#ff4fa3; --g:#ff4fa3}
+.piscas i:nth-child(4n+2){background:#ffd166; --g:#ffd166; animation-delay:.4s}
+.piscas i:nth-child(4n+3){background:#b07cff; --g:#b07cff; animation-delay:.8s}
+.piscas i:nth-child(4n){background:#5fe0ff; --g:#5fe0ff; animation-delay:1.2s}
+@keyframes pisca{0%,100%{opacity:1; box-shadow:0 0 8px 2px var(--g)} 50%{opacity:.35; box-shadow:none}}
+.natal .wordmark a{position:relative}
+.natal .wordmark a::before{content:""; position:absolute; left:-.05em; top:-.16em; width:.6em; height:.52em; pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 52'%3E%3Cpath d='M7 40Q16 6 44 8Q54 12 52 32L46 33Q44 20 34 21Q36 30 38 40z' fill='%23ff3d96'/%3E%3Crect x='3' y='37' width='38' height='12' rx='6' fill='%23fff' stroke='%23d9dde0'/%3E%3Ccircle cx='50' cy='34' r='6.5' fill='%23fff' stroke='%23d9dde0'/%3E%3C/svg%3E") no-repeat center/contain;
+  transform:rotate(-16deg)}
+.natal-btn{position:fixed; right:14px; bottom:calc(14px + env(safe-area-inset-bottom,0px)); z-index:6; width:38px; height:38px; border-radius:50%; border:1px solid var(--line); background:var(--surface); color:var(--ink); font-size:18px; line-height:1; cursor:pointer; box-shadow:0 2px 8px rgba(0,0,0,.25); display:none}
+.natal .natal-btn{display:block}
+.natal-btn[aria-pressed="false"]{opacity:.55}
+@media (prefers-reduced-motion: reduce){ .piscas i{animation:none; box-shadow:0 0 6px 1px var(--g)} }
 </style>
 </head>
 <body>
@@ -332,6 +351,7 @@ footer p{margin:0 0 8px; max-width:68ch}
       <button role="tab" id="t-voce" data-tab="voce" aria-selected="false">Pra você<span class="n" id="n-voce"></span></button>
     </nav>
   </header>
+  <div class="piscas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="calcadao" aria-hidden="true"></div>
 
   <div class="bar" id="bar">
@@ -1507,6 +1527,46 @@ setInterval(()=>{ const m = nowSP().mins; if(Math.floor(m/5)!==Math.floor(lastMi
       {duration:750, delay:280, easing:"cubic-bezier(.7,0,.3,1)", fill:"forwards"}).onfinish = ir;
   });
   addEventListener("pageshow", e=>{ if(e.persisted){ document.documentElement.classList.remove("voltando"); document.querySelectorAll(".portal").forEach(n=>n.remove()); } });
+})();
+</script>
+<script>
+// Natal: neve leve e pisca-pisca de 1/12 a 6/1. Botão ❄ liga e desliga a neve.
+(function(){
+  const h = new Date(), m = h.getMonth(), d = h.getDate();
+  if(!(m === 11 || (m === 0 && d <= 6))) return;
+  document.documentElement.classList.add("natal");
+  const calmo = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "natal-btn"; b.textContent = "❄";
+  b.title = "Neve de Natal"; b.setAttribute("aria-label", "Neve de Natal");
+  document.body.appendChild(b);
+  let liga = !calmo;
+  try{ const v = localStorage.getItem("exqNeve"); if(v !== null) liga = v === "1"; }catch(e){}
+  const c = document.createElement("canvas"); c.className = "natal-neve"; c.setAttribute("aria-hidden","true");
+  const x = c.getContext("2d"); let W, H, F = [], raf = 0;
+  const tam = ()=>{ const r = devicePixelRatio || 1; W = innerWidth; H = innerHeight; c.width = W*r; c.height = H*r; x.setTransform(r,0,0,r,0,0); };
+  const novo = topo => ({ x:Math.random()*W, y:topo ? -10 : Math.random()*H, r:1 + Math.random()*2.4, v:.35 + Math.random()*.9, f:Math.random()*6.28, o:.45 + Math.random()*.5 });
+  const passo = ()=>{
+    x.clearRect(0,0,W,H);
+    for(const p of F){
+      p.y += p.v; p.f += .012; p.x += Math.sin(p.f)*.4;
+      if(p.y > H + 10){ Object.assign(p, novo(true)); }
+      x.globalAlpha = p.o; x.beginPath(); x.arc(p.x, p.y, p.r, 0, 6.283); x.fillStyle = "#fbf4ff"; x.fill(); x.lineWidth = .7; x.strokeStyle = "rgba(90,50,120,.35)"; x.stroke();
+    }
+    raf = requestAnimationFrame(passo);
+  };
+  const ligar = on=>{
+    liga = on; b.setAttribute("aria-pressed", on ? "true" : "false");
+    if(on){
+      if(!c.isConnected) document.body.appendChild(c);
+      tam(); F = Array.from({length: Math.round(Math.min(90, W*H/14000))}, ()=>novo(false));
+      cancelAnimationFrame(raf); passo();
+    } else { cancelAnimationFrame(raf); c.remove(); }
+  };
+  b.addEventListener("click", ()=>{ ligar(!liga); try{ localStorage.setItem("exqNeve", liga ? "1" : "0"); }catch(e){} });
+  addEventListener("resize", ()=>{ if(liga) tam(); });
+  document.addEventListener("visibilitychange", ()=>{ if(!liga) return; if(document.hidden) cancelAnimationFrame(raf); else passo(); });
+  ligar(liga);
 })();
 </script>
 </body>
