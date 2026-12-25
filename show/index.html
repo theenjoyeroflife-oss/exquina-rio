@@ -363,7 +363,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 24/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
+    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 25/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
     <p>Data, horário e preço mudam. <b>a def.</b> quer dizer horário a confirmar no ingresso, e <b>necessário confirmar</b> pede checagem antes de sair.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -633,7 +633,11 @@ const SRC = {
   tsLadob1226: "https://tasendo.com.br/rio-de-janeiro/festas/fresh-baile-x-baile-do-andrew-no-rio",
   tsAltovidigal1226: "https://tasendo.com.br/rio-de-janeiro/festas/morro-eletronico-no-alto-vidigal-26-12",
   tsTiradentes0102: "https://tasendo.com.br/rio-de-janeiro/festas/1-se-essa-rua-fosse-pop-do-ano-praca-tiradentes",
-  tsArvrao0109: "https://tasendo.com.br/rio-de-janeiro/festas/suel-no-mirante-do-arvrao-2027-01-09"
+  tsArvrao0109: "https://tasendo.com.br/rio-de-janeiro/festas/suel-no-mirante-do-arvrao-2027-01-09",
+  tsSaoclemente1226: "https://tasendo.com.br/rio-de-janeiro/festas/vai-dar-samba-convida-suel-landim",
+  tsUrca1227b: "https://tasendo.com.br/rio-de-janeiro/festas/rara-alto-verao-rio-de-janeiro-27-12-2026",
+  tsFundicao0110: "https://tasendo.com.br/rio-de-janeiro/festas/ceu-na-terra-ensaio-aberto-10-01-na-fundicao",
+  tsArenabangu0110: "https://tasendo.com.br/rio-de-janeiro/festas/festival-baile-das-antigas-10jan-dom-arena-bangu-bangu-shopping"
 };
 
 const CATS = {
@@ -721,7 +725,8 @@ const V = [
  {id:"manouche", n:"Clube Manouche", b:"Jardim Botânico", r:"sul", t:"casa", a:"Rua Jardim Botânico, 983", lat:-22.9665, lng:-43.2195},
  {id:"samol", n:"Arena Samol", b:"Gamboa", r:"centro", t:"quadra", a:"Rua Costa Barros, 34", lat:-22.8975, lng:-43.1960},
  {id:"ladob", n:"Centro Cultural Lado B", b:"Centro", r:"centro", t:"centro", a:"Rua Primeiro de Março, 14", lat:-22.9050, lng:-43.1745},
- {id:"altovidigal", n:"Alto Vidigal Brasil", b:"Vidigal", r:"sul", t:"lounge", a:"Rua Armando Almeida Lima, 2", lat:-22.9925, lng:-43.2370}
+ {id:"altovidigal", n:"Alto Vidigal Brasil", b:"Vidigal", r:"sul", t:"lounge", a:"Rua Armando Almeida Lima, 2", lat:-22.9925, lng:-43.2370},
+ {id:"saoclemente", n:"Quadra da São Clemente", b:"Cidade Nova", r:"centro", t:"quadra", a:"Av. Presidente Vargas, 3102", lat:-22.9085, lng:-43.2050}
 ];
 
 const SEG = [];
@@ -736,7 +741,7 @@ const E = [
  {id:"amazonicas", v:"ccbb", t:"Exposição Amazônicas: poéticas femininas", c:["cultura"], d:[6,0], h:"09:00", p:"Consulte", ck:1, dur:11, de:"2026-09-02", ate:"2026-11-16", s:"ccbb", x:"Últimos dias: a mostra fica no CCBB até 16/11."}
 ];
 
-// Datas únicas conferidas entre 04/11 e 24/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
+// Datas únicas conferidas entre 04/11 e 25/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
 const D = [
  {id:"d-lido-1226", dt:"2026-12-26", v:"lido", t:"Rock 80 Festival Copacabana", c:["show"], h:"12:00", p:"Ingresso solidário", f:1, ck:1, dur:9, s:"tsLido1226", x:"Dez bandas e DJ tocando rock dos anos 80 na Praça do Lido, em 26 e 27/12."},
  {id:"d-arvrao-1226", dt:"2026-12-26", v:"arvrao", t:"Dipropósito", c:["show"], h:"16:00", p:"R$ 33", dur:6, s:"tsArvrao1226", x:"Tarde de pagode no alto do Vidigal."},
@@ -748,11 +753,13 @@ const D = [
  {id:"d-samol-1226", dt:"2026-12-26", v:"samol", t:"Kilariô Afro Baile: último baile do ano", c:["festa", "funk"], h:"22:00", p:"Grátis", f:1, dur:6, s:"tsSamol1226", x:"O coletivo Kilariô fecha 2026 com música preta do começo ao fim, na Gamboa."},
  {id:"d-ladob-1226", dt:"2026-12-26", v:"ladob", t:"Fresh Baile x Baile do Andrew: charme vs funk", c:["charme", "funk"], h:"22:00", p:"A partir de R$ 35", dur:6, s:"tsLadob1226", x:"Encontro do Fresh Baile, de Cabo Frio, com o Baile do Andrew, de Recife, com Vítor Pires, Negrita e Iury Andrew."},
  {id:"d-altovidigal-1226", dt:"2026-12-26", v:"altovidigal", t:"Morro Eletrônico com Gavi, Dener, Fleming e DJ Grin.go", c:["eletronica"], h:"22:00", p:"Grátis", f:1, ck:1, dur:8, s:"tsAltovidigal1226", x:"Oito horas de eletrônica até o amanhecer, com vista para o mar no alto do Vidigal."},
+ {id:"d-saoclemente-1226", dt:"2026-12-26", v:"saoclemente", t:"Vai Dar Samba com Suel e Landim", c:["festa", "funk"], h:"22:00", p:"Consulte", ck:1, dur:6, s:"tsSaoclemente1226", x:"Pós-Natal com pagode e funk no estacionamento da quadra da São Clemente; Suel comanda a edição."},
  {id:"d-dedge-1226", dt:"2026-12-26", v:"dedge", t:"D-Edge Rio apresenta Patrice Bäumel", c:["eletronica"], h:"23:00", p:"Consulte", dur:6, s:"tsDedge1226", x:"O DJ holandês no clube da Zona Portuária."},
  {id:"d-agyto-1226", dt:"2026-12-26", v:"agyto", t:"Afro Love nº 2: DJ Tareq, Júlio Rodrigues e 22Zayna", c:["festa", "funk"], h:"23:00", p:"Consulte", ck:1, dur:6, s:"tsAgyto1226", x:"Amapiano, afro, funk, shatta e bouyon, das 23h às 5h. Dress code laranja e branco."},
  {id:"d-mocamba-1227", dt:"2026-12-27", v:"mocamba", t:"Baile do Corello: aniversário do Papa do Charme", c:["charme"], h:"14:00", p:"Consulte", ck:1, dur:8, s:"tsMocamba1227", x:"DJ Corello comanda uma tarde de charme, R&B, hip hop, new jack swing e clássicos da black music, das 14h às 22h."},
  {id:"d-boho-1227", dt:"2026-12-27", v:"boho", t:"Tommax Sunset Sessions", c:["eletronica"], h:"16:00", p:"A partir de R$ 125", dur:6, s:"tsBoho1227", x:"Edição beira-mar para ver o pôr do sol com música eletrônica."},
  {id:"d-urca-1227", dt:"2026-12-27", v:"urca", t:"Rara Alto Verão", c:["eletronica", "festa"], h:"21:00", p:"A partir de R$ 150", dur:6, s:"tsUrca1227", x:"Edição de verão da festa no Pão de Açúcar."},
+ {id:"d-urca-1227b", dt:"2026-12-27", v:"urca", t:"Rara Alto Verão no Pão de Açúcar", c:["eletronica", "festa"], h:"21:00", p:"A partir de R$ 150", ck:1, dur:6, s:"tsUrca1227b", x:"Edição de verão da festa Rara no Morro da Urca."},
  {id:"d-jockey-1228", dt:"2026-12-28", v:"jockey", t:"Tropí: pré-réveillon no Jockey", c:["eletronica", "festa"], h:"20:00", p:"A partir de R$ 43", ck:1, dur:6, s:"tsJockey1228", x:"Festa de pré-réveillon no EXC, no Jockey Club da Gávea."},
  {id:"d-bosque-1228", dt:"2026-12-28", v:"bosque", t:"Funk Mondays com DJ Zullu", c:["funk"], h:"20:00", p:"A partir de R$ 77", dur:5, s:"tsBosque1228", x:"Segunda de funk no Bosque Bar, ao ar livre e com vista para o Cristo."},
  {id:"d-axiamarina-1228", dt:"2026-12-28", v:"axiamarina", t:"Undr Rio 2026", c:["eletronica"], h:"21:00", p:"Consulte", ck:1, dur:7, s:"tsAxiamarina1228", x:"Primeira edição carioca da Undr, open air de música eletrônica na Marina da Glória."},
@@ -785,7 +792,9 @@ const D = [
  {id:"d-circo-0108", dt:"2027-01-08", v:"circo", t:"Bailão da Mart'nália com Baile Charme do DJ Michell", c:["show", "charme"], h:"20:00", p:"A partir de R$ 90", dur:5, s:"tsCirco0108", x:"Mart'nália abre o verão do Circo Voador com seu bailão, e o DJ Michell faz o baile charme."},
  {id:"d-bosque-0108", dt:"2027-01-08", v:"bosque", t:"Bosque Vacation com DJ Zigão", c:["funk", "festa"], h:"20:00", p:"A partir de R$ 66", dur:5, s:"tsBosque0108", x:"Sexta no Bosque com DJ Zigão, ao ar livre e com vista para o Cristo."},
  {id:"d-tiradentes-0108", dt:"2027-01-08", v:"tiradentes", t:"Taj Mahal: groove brasileiro", c:["festa"], h:"20:00", p:"Consulte", ck:1, dur:6, s:"tsTiradentes0108", x:"Festa só de música brasileira com groove, de Jorge Ben a Tim Maia, Cassiano e Djavan."},
- {id:"d-arvrao-0109", dt:"2027-01-09", v:"arvrao", t:"Suel no Mirante do Arvrão", c:["show"], h:"16:00", p:"Consulte", ck:1, dur:5, s:"tsArvrao0109", x:"Suel faz pagode com clássicos para cantar junto, no alto do Vidigal."}
+ {id:"d-arvrao-0109", dt:"2027-01-09", v:"arvrao", t:"Suel no Mirante do Arvrão", c:["show"], h:"16:00", p:"Consulte", ck:1, dur:5, s:"tsArvrao0109", x:"Suel faz pagode com clássicos para cantar junto, no alto do Vidigal."},
+ {id:"d-fundicao-0110", dt:"2027-01-10", v:"fundicao", t:"Céu na Terra: ensaio aberto", c:["festa"], h:"11:00", p:"A partir de R$ 30", dur:5, s:"tsFundicao0110", x:"Ensaio aberto do bloco Céu na Terra, com repertório dedicado a Tim Maia, homenageado do ano."},
+ {id:"d-arenabangu-0110", dt:"2027-01-10", v:"arenabangu", t:"Festival Baile das Antigas", c:["funk"], h:"15:00", p:"A partir de R$ 27,74", dur:8, s:"tsArenabangu0110", x:"Equipes de som, DJs, MCs e passinho no Bangu Shopping, com funk das antigas."}
 ];
 
 const ALL = E.concat(D);
@@ -1145,7 +1154,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Datas conferidas em 24/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
+  const note = `<p class="note"><b>Datas conferidas em 25/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
   const msg = ST.when==="agora" ? "Nada rolando agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");
