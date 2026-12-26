@@ -365,7 +365,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta duas coisas: a programação fixa de cada lugar (toda segunda, 1º sábado do mês etc.), recalculada todo dia, e as datas avulsas lidas nos perfis de Instagram e nas agendas das casas (Tá Sendo) em 25/12/2026. Quando um post anuncia a atração de uma noite, ele substitui a linha genérica daquele dia. ≈ marca horário aproximado; "a def." é horário ainda não divulgado; "necessário confirmar" marca programação de fontes mais antigas ou que varia muito.</p>
+    <p><b>Como funciona.</b> A agenda junta duas coisas: a programação fixa de cada lugar (toda segunda, 1º sábado do mês etc.), recalculada todo dia, e as datas avulsas lidas nos perfis de Instagram e nas agendas das casas (Tá Sendo) em 26/12/2026. Quando um post anuncia a atração de uma noite, ele substitui a linha genérica daquele dia. ≈ marca horário aproximado; "a def." é horário ainda não divulgado; "necessário confirmar" marca programação de fontes mais antigas ou que varia muito.</p>
     <p>Rodas de rua cancelam com chuva, mudam de dia e às vezes acabam. Antes de sair, veja o perfil da roda ou da casa. Fontes: Mapa das Rodas de Samba 2025 (Prefeitura do Rio), Riotur, Time Out Rio, Catraca Livre, Diário do Rio, Sopa Cultural, O Globo e outras, linkadas em cada evento.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -1035,13 +1035,8 @@ const E = [
  {id:"nevadakara", v:"nevada", t:"Karaokê do Nevada", c:["karaoke"], d:[3,4,5,6,0], h:"19:00", p:"Consulte", ck:1, dur:7, s:"nevada", x:"Conhecido como o maior karaokê da Tijuca, com sinuca e cerveja gelada, de quarta a domingo até as 2h."}
 ];
 
-// Datas avulsas conferidas no Tá Sendo em 25/12/2026 (o navegador com o Instagram não estava disponível). rep = eventos fixos que essa data substitui; tbd = horário não divulgado.
+// Datas avulsas conferidas no Tá Sendo em 26/12/2026 (o navegador com o Instagram não estava disponível). rep = eventos fixos que essa data substitui; tbd = horário não divulgado.
 const D = [
- {id:"d-renas-1225", dt:"2026-12-25", v:"renas", t:"Natal do Rena com Fruta do Pé", c:["samba"], h:"16:00", p:"R$ 23,99", dur:6, s:"tsRenas1225", x:"Samba autoral no dia de Natal com a roda de raiz da Zona Oeste."},
- {id:"d-batuq-1225", dt:"2026-12-25", v:"batuq", t:"Natal com Pagode do Pig e convidados", c:["pagode"], h:"17:00", p:"Consulte", ck:1, dur:6, s:"tsBatuq1225", x:"O Pagode do Pig e convidados comandam o Natal na Casinha Amarela."},
- {id:"d-clementina-1225", dt:"2026-12-25", v:"clementina", t:"Terreiro de Crioulo canta Samba 90", c:["samba", "pagode"], h:"17:00", p:"A partir de R$ 27,50", dur:6, s:"tsClementina1225", x:"Noite de Natal em homenagem ao samba dos anos 1990; a casa pede para ir de branco."},
- {id:"d-beco-1225", dt:"2026-12-25", v:"beco", t:"Samba de Natal com Arruda e Bota Dendê", c:["samba"], h:"18:00", p:"A partir de R$ 38,99", dur:7, s:"tsBeco1225", x:"Noite de Natal no Beco com os grupos Arruda e Bota Dendê."},
- {id:"d-arcos-1225", dt:"2026-12-25", v:"arcos", t:"Lapa do Meu Samba", c:["samba", "pagode"], h:"19:00", p:"Grátis", f:1, ck:1, dur:4, s:"tsArcos1225", x:"Roda semanal e gratuita embaixo dos Arcos; confira se acontece no Natal."},
  {id:"d-scenarium-1226", dt:"2026-12-26", v:"scenarium", t:"Samba & Feijoada com Adilson da Vila", c:["samba", "feijoada"], h:"12:00", p:"R$ 75", rep:["scenfeij"], dur:5, s:"tsScenarium1226", x:"Casa abre às 12h, com feijoada e samba ao vivo."},
  {id:"d-cac-1226", dt:"2026-12-26", v:"cac", t:"Samba do Nobre: Dudu Nobre, Xande de Pilares e Andrézinho do Molejo", c:["samba", "pagode"], h:"14:00", p:"Consulte", dur:8, s:"tsCac1226", x:"Pré-réveillon com Dudu Nobre recebendo Andrézinho do Molejo, Xande de Pilares, Família Pagodinho e Ramon Ramos."},
  {id:"d-terraco-1226", dt:"2026-12-26", v:"terraco", t:"Bernini", c:["samba", "pagode"], h:"15:00", p:"Grátis até 18h", f:1, dur:7, s:"tsTerraco1226", x:"Das 15h às 22h. Entrada grátis até 18h com retirada de ingresso; depois, couvert."},
@@ -1449,7 +1444,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Atualizado com o Instagram e a agenda das casas em 25/12.</b> Linhas com o selo <b>anunciado no Instagram</b> vieram de posts com data; as demais seguem a programação fixa da roda ou do bar. ≈ é horário aproximado; <b>necessário confirmar</b> pede checagem no perfil antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : " Em cada dia, os eventos seguem a popularidade do gênero no Rio (samba, pagode, bossa nova, rock…), com os <b>botequins</b> na frente."}</p>`;
+  const note = `<p class="note"><b>Atualizado com o Instagram e a agenda das casas em 26/12.</b> Linhas com o selo <b>anunciado no Instagram</b> vieram de posts com data; as demais seguem a programação fixa da roda ou do bar. ≈ é horário aproximado; <b>necessário confirmar</b> pede checagem no perfil antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : " Em cada dia, os eventos seguem a popularidade do gênero no Rio (samba, pagode, bossa nova, rock…), com os <b>botequins</b> na frente."}</p>`;
   const msg = ST.when==="agora" ? "Nenhuma roda no ar agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");

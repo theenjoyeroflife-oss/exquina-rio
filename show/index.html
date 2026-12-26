@@ -363,7 +363,7 @@ footer p{margin:0 0 8px; max-width:68ch}
   <main id="view"></main>
 
   <footer>
-    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 25/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
+    <p><b>Como funciona.</b> A agenda junta a programação fixa de alguns lugares (o baile do Viaduto aos sábados, a Feira Hippie aos domingos, as exposições do CCBB) com datas únicas de shows e festas, conferidas em 26/12/2026 no Tá Sendo, no Songkick, em sites de ingresso e na imprensa. Cada evento leva o link da fonte.</p>
     <p>Data, horário e preço mudam. <b>a def.</b> quer dizer horário a confirmar no ingresso, e <b>necessário confirmar</b> pede checagem antes de sair.</p>
     <p>Salvos, "vou" e ocultos ficam guardados só neste navegador.</p>
   </footer>
@@ -637,7 +637,10 @@ const SRC = {
   tsSaoclemente1226: "https://tasendo.com.br/rio-de-janeiro/festas/vai-dar-samba-convida-suel-landim",
   tsUrca1227b: "https://tasendo.com.br/rio-de-janeiro/festas/rara-alto-verao-rio-de-janeiro-27-12-2026",
   tsFundicao0110: "https://tasendo.com.br/rio-de-janeiro/festas/ceu-na-terra-ensaio-aberto-10-01-na-fundicao",
-  tsArenabangu0110: "https://tasendo.com.br/rio-de-janeiro/festas/festival-baile-das-antigas-10jan-dom-arena-bangu-bangu-shopping"
+  tsArenabangu0110: "https://tasendo.com.br/rio-de-janeiro/festas/festival-baile-das-antigas-10jan-dom-arena-bangu-bangu-shopping",
+  tsLido1228: "https://tasendo.com.br/rio-de-janeiro/festas/rock-80-festival-copacabana-nova-data-28-e-29-dezembro",
+  tsLido1229: "https://tasendo.com.br/rio-de-janeiro/festas/rock-80-festival-copacabana-nova-data-28-e-29-dezembro",
+  tsAldeia0112: "https://tasendo.com.br/rio-de-janeiro/festas/good-timez-baile-funk-com-2l-da-vila-velha-12-01"
 };
 
 const CATS = {
@@ -741,9 +744,8 @@ const E = [
  {id:"amazonicas", v:"ccbb", t:"Exposição Amazônicas: poéticas femininas", c:["cultura"], d:[6,0], h:"09:00", p:"Consulte", ck:1, dur:11, de:"2026-09-02", ate:"2026-11-16", s:"ccbb", x:"Últimos dias: a mostra fica no CCBB até 16/11."}
 ];
 
-// Datas únicas conferidas entre 04/11 e 25/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
+// Datas únicas conferidas entre 04/11 e 26/12/2026 (Tá Sendo). tbd = horário a confirmar no ingresso.
 const D = [
- {id:"d-lido-1226", dt:"2026-12-26", v:"lido", t:"Rock 80 Festival Copacabana", c:["show"], h:"12:00", p:"Ingresso solidário", f:1, ck:1, dur:9, s:"tsLido1226", x:"Dez bandas e DJ tocando rock dos anos 80 na Praça do Lido, em 26 e 27/12."},
  {id:"d-arvrao-1226", dt:"2026-12-26", v:"arvrao", t:"Dipropósito", c:["show"], h:"16:00", p:"R$ 33", dur:6, s:"tsArvrao1226", x:"Tarde de pagode no alto do Vidigal."},
  {id:"d-circo-1226", dt:"2026-12-26", v:"circo", t:"TZ da Coronel: Lado Mau", c:["funk", "show"], h:"20:00", p:"A partir de R$ 70", dur:5, s:"tsCirco1226", x:"Estreia do show Lado Mau, com Luccas Carlos, Senndy e outros convidados."},
  {id:"d-passeio-1226", dt:"2026-12-26", v:"passeio", t:"Funkão: Zigão, FP do Trem Bala e Maneirinho", c:["funk"], h:"20:00", p:"Grátis", f:1, dur:6, s:"tsPasseio1226", x:"Baile gratuito na Lapa com Zigão, FP do Trem Bala, Maneirinho e convidados."},
@@ -760,11 +762,13 @@ const D = [
  {id:"d-boho-1227", dt:"2026-12-27", v:"boho", t:"Tommax Sunset Sessions", c:["eletronica"], h:"16:00", p:"A partir de R$ 125", dur:6, s:"tsBoho1227", x:"Edição beira-mar para ver o pôr do sol com música eletrônica."},
  {id:"d-urca-1227", dt:"2026-12-27", v:"urca", t:"Rara Alto Verão", c:["eletronica", "festa"], h:"21:00", p:"A partir de R$ 150", dur:6, s:"tsUrca1227", x:"Edição de verão da festa no Pão de Açúcar."},
  {id:"d-urca-1227b", dt:"2026-12-27", v:"urca", t:"Rara Alto Verão no Pão de Açúcar", c:["eletronica", "festa"], h:"21:00", p:"A partir de R$ 150", ck:1, dur:6, s:"tsUrca1227b", x:"Edição de verão da festa Rara no Morro da Urca."},
+ {id:"d-lido-1228", dt:"2026-12-28", v:"lido", t:"Rock 80 Festival Copacabana", c:["show"], h:"12:00", p:"Ingresso solidário", f:1, ck:1, dur:9, s:"tsLido1228", x:"Nova data do festival, antes marcado para 26 e 27/12: dez bandas e DJ de rock dos anos 80, com comida e bebida na praça."},
  {id:"d-jockey-1228", dt:"2026-12-28", v:"jockey", t:"Tropí: pré-réveillon no Jockey", c:["eletronica", "festa"], h:"20:00", p:"A partir de R$ 43", ck:1, dur:6, s:"tsJockey1228", x:"Festa de pré-réveillon no EXC, no Jockey Club da Gávea."},
  {id:"d-bosque-1228", dt:"2026-12-28", v:"bosque", t:"Funk Mondays com DJ Zullu", c:["funk"], h:"20:00", p:"A partir de R$ 77", dur:5, s:"tsBosque1228", x:"Segunda de funk no Bosque Bar, ao ar livre e com vista para o Cristo."},
  {id:"d-axiamarina-1228", dt:"2026-12-28", v:"axiamarina", t:"Undr Rio 2026", c:["eletronica"], h:"21:00", p:"Consulte", ck:1, dur:7, s:"tsAxiamarina1228", x:"Primeira edição carioca da Undr, open air de música eletrônica na Marina da Glória."},
  {id:"d-mam-1228", dt:"2026-12-28", v:"mam", t:"Matuê e LeaLL: pré-réveillon", c:["show"], h:"22:00", p:"A partir de R$ 98", ck:1, dur:5, s:"tsMam1228", x:"Matuê e LeaLL, nomes do trap e do rap nacional, com DJs nos Jardins do MAM."},
  {id:"d-urca-1228", dt:"2026-12-28", v:"urca", t:"SkySunrise: pré-réveillon", c:["eletronica"], h:"22:00", p:"A partir de R$ 140", dur:8, s:"tsUrca1228", x:"Festa que vai até o nascer do sol no SkyPark do Morro da Urca."},
+ {id:"d-lido-1229", dt:"2026-12-29", v:"lido", t:"Rock 80 Festival Copacabana", c:["show"], h:"12:00", p:"Ingresso solidário", f:1, ck:1, dur:9, s:"tsLido1229", x:"Nova data do festival, antes marcado para 26 e 27/12: dez bandas e DJ de rock dos anos 80, com comida e bebida na praça."},
  {id:"d-arvrao-1229", dt:"2026-12-29", v:"arvrao", t:"Pique Novo e Bokaloka", c:["show"], h:"16:00", p:"A partir de R$ 33", ck:1, dur:6, s:"tsArvrao1229", x:"Tarde de pagode com Pique Novo e Bokaloka no Vidigal."},
  {id:"d-sacadura-1229", dt:"2026-12-29", v:"sacadura", t:"Chá da Alice: 17 anos", c:["festa"], h:"22:00", p:"A partir de R$ 70", ck:1, dur:6, s:"tsSacadura1229", x:"Festa de aniversário de 17 anos do Chá da Alice, no Sacadura 154."},
  {id:"d-urca-1229", dt:"2026-12-29", v:"urca", t:"Oculto: Pré-New Year", c:["eletronica"], h:"22:00", p:"A partir de R$ 250", dur:8, s:"tsUrca1229", x:"Primeira edição da Oculto no Morro da Urca, a maior do ano."},
@@ -794,7 +798,8 @@ const D = [
  {id:"d-tiradentes-0108", dt:"2027-01-08", v:"tiradentes", t:"Taj Mahal: groove brasileiro", c:["festa"], h:"20:00", p:"Consulte", ck:1, dur:6, s:"tsTiradentes0108", x:"Festa só de música brasileira com groove, de Jorge Ben a Tim Maia, Cassiano e Djavan."},
  {id:"d-arvrao-0109", dt:"2027-01-09", v:"arvrao", t:"Suel no Mirante do Arvrão", c:["show"], h:"16:00", p:"Consulte", ck:1, dur:5, s:"tsArvrao0109", x:"Suel faz pagode com clássicos para cantar junto, no alto do Vidigal."},
  {id:"d-fundicao-0110", dt:"2027-01-10", v:"fundicao", t:"Céu na Terra: ensaio aberto", c:["festa"], h:"11:00", p:"A partir de R$ 30", dur:5, s:"tsFundicao0110", x:"Ensaio aberto do bloco Céu na Terra, com repertório dedicado a Tim Maia, homenageado do ano."},
- {id:"d-arenabangu-0110", dt:"2027-01-10", v:"arenabangu", t:"Festival Baile das Antigas", c:["funk"], h:"15:00", p:"A partir de R$ 27,74", dur:8, s:"tsArenabangu0110", x:"Equipes de som, DJs, MCs e passinho no Bangu Shopping, com funk das antigas."}
+ {id:"d-arenabangu-0110", dt:"2027-01-10", v:"arenabangu", t:"Festival Baile das Antigas", c:["funk"], h:"15:00", p:"A partir de R$ 27,74", dur:8, s:"tsArenabangu0110", x:"Equipes de som, DJs, MCs e passinho no Bangu Shopping, com funk das antigas."},
+ {id:"d-aldeia-0112", dt:"2027-01-12", v:"aldeia", t:"Good Timez Baile Funk com 2L da Vila Velha", c:["funk"], h:"21:00", p:"A partir de R$ 60", ck:1, dur:5, s:"tsAldeia0112", x:"Baile funk na Aldeia Lagoa com 2L da Vila Velha, Corth, Zag e Pace."}
 ];
 
 const ALL = E.concat(D);
@@ -1154,7 +1159,7 @@ function viewAgenda(data){
   // Com localização (mesmo sem o filtro "Perto de mim"), cada dia vai do mais perto ao mais longe.
   if(GEO.pos) list = list.slice().sort((a,b)=> a.day.i-b.day.i || (a.state==="now")-(b.state==="now") || kmTo(a.v)-kmTo(b.v) || genOrd(a.e)-genOrd(b.e) || a.start-b.start);
   const hiddenCount = S.hidden.size;
-  const note = `<p class="note"><b>Datas conferidas em 25/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
+  const note = `<p class="note"><b>Datas conferidas em 26/12.</b> Linhas com o selo <b>data confirmada</b> são shows e festas com dia marcado; as demais seguem a programação fixa do lugar. <b>a def.</b> é horário a confirmar no ingresso; <b>necessário confirmar</b> pede checagem antes de sair.${GEO.pos ? " Em cada dia, os eventos vão do <b>mais perto de você</b> ao mais longe." : ""}</p>`;
   const msg = ST.when==="agora" ? "Nada rolando agora com esses filtros. Tente “Hoje” ou “Em breve”." : "Tire algum filtro para ver mais.";
   return nearNote() + note + renderSections(list, msg, true) +
     (hiddenCount ? `<p class="hiddeninfo">${hiddenCount} evento${hiddenCount>1?"s":""} oculto${hiddenCount>1?"s":""}. <button class="linkbtn" data-unhide="all">Mostrar de novo</button></p>` : "");
